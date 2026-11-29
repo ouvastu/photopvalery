@@ -4,7 +4,7 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import { AUTEUR, MUSEE, SITE_DESCRIPTION, SITE_TITLE } from '../consts';
-import { estJournees, parDate, photoDeCouverture, titreCourt } from '../lib/rubriques';
+import { estJournees, parDate, photoDeCouverture, resume, titreCourt } from '../lib/rubriques';
 
 const posts = (await getCollection('blog')).sort(parDate);
 
@@ -71,7 +71,11 @@ const jourMois = (date: Date) => date.toLocaleDateString('fr-FR', { day: 'numeri
 									const photo = photoDeCouverture(post);
 									return (
 										<li>
-											<a href={`/blog/${post.id}/`}>
+											<a
+												href={`/blog/${post.id}/`}
+												data-apercu-image={photo?.src}
+												data-apercu-resume={resume(post, 230)}
+											>
 												<span class="annee">{post.data.pubDate.getFullYear()}</span>
 												<span class="repere" aria-hidden="true" />
 												<span class="vignette">
@@ -101,10 +105,62 @@ const jourMois = (date: Date) => date.toLocaleDateString('fr-FR', { day: 'numeri
 					))
 				}
 			</div>
+			<div class="apercu" aria-hidden="true">
+				<img alt="" />
+				<div class="apercu-texte">
+					<p class="apercu-titre"></p>
+					<p class="apercu-date"></p>
+					<p class="apercu-resume"></p>
+				</div>
+			</div>
 		</main>
 		<Footer />
 	</body>
 </html>
+
+<script>
+	// Fiche d'aperçu au survol : grande photo et début de l'introduction (souris seulement).
+	const fiche = document.querySelector<HTMLElement>('.apercu');
+	if (fiche && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+		const img = fiche.querySelector('img')!;
+		const titre = fiche.querySelector('.apercu-titre')!;
+		const date = fiche.querySelector('.apercu-date')!;
+		const texte = fiche.querySelector<HTMLElement>('.apercu-resume')!;
+		let minuterie: number | undefined;
+		const placer = (x: number, y: number) => {
+			const l = fiche.offsetWidth;
+			const h = fiche.offsetHeight;
+			const marge = 16;
+			const ecart = 28;
+			let gauche = x + ecart;
+			if (gauche + l > innerWidth - marge) gauche = x - ecart - l;
+			gauche = Math.max(marge, gauche);
+			const haut = Math.max(marge, Math.min(y - h / 3, innerHeight - h - marge));
+			fiche.style.transform = 'translate(' + gauche + 'px, ' + haut + 'px)';
+		};
+		document.querySelectorAll<HTMLAnchorElement>('.frise a').forEach((lien) => {
+			lien.addEventListener('mouseenter', (e) => {
+				clearTimeout(minuterie);
+				const source = lien.dataset.apercuImage;
+				if (source) img.src = source;
+				img.hidden = !source;
+				titre.textContent = lien.querySelector('.titre')?.textContent ?? '';
+				date.textContent =
+					(lien.querySelector('time')?.textContent ?? '') + ' ' + (lien.querySelector('.annee')?.textContent ?? '');
+				texte.textContent = lien.dataset.apercuResume ?? '';
+				texte.hidden = !lien.dataset.apercuResume;
+				placer(e.clientX, e.clientY);
+				minuterie = window.setTimeout(() => fiche.classList.add('visible'), 120);
+			});
+			lien.addEventListener('mousemove', (e) => placer(e.clientX, e.clientY));
+			lien.addEventListener('mouseleave', () => {
+				clearTimeout(minuterie);
+				fiche.classList.remove('visible');
+			});
+		});
+		addEventListener('scroll', () => fiche.classList.remove('visible'), { passive: true });
+	}
+</script>
 
 <style>
 	.intro {
@@ -273,6 +329,72 @@ const jourMois = (date: Date) => date.toLocaleDateString('fr-FR', { day: 'numeri
 		transform: scale(1.06);
 	}
 
+	/* ---------- Fiche d'aperçu au survol ---------- */
+	.apercu {
+		position: fixed;
+		top: 0;
+		left: 0;
+		z-index: 50;
+		width: 360px;
+		max-width: calc(100vw - 32px);
+		background-color: #fff;
+		border-radius: 4px;
+		box-shadow: 0 18px 50px rgba(0, 0, 0, 0.22), 0 2px 8px rgba(0, 0, 0, 0.08);
+		overflow: hidden;
+		pointer-events: none;
+		opacity: 0;
+		visibility: hidden;
+		transition: opacity 0.18s ease, visibility 0.18s;
+	}
+	.apercu.visible {
+		opacity: 1;
+		visibility: visible;
+	}
+	.apercu img {
+		display: block;
+		width: 100%;
+		aspect-ratio: 3 / 2;
+		object-fit: cover;
+		margin: 0;
+		border-radius: 0;
+		box-shadow: none;
+		background-color: rgb(var(--gray-light));
+	}
+	.apercu img[hidden],
+	.apercu-resume[hidden] {
+		display: none;
+	}
+	.apercu-texte {
+		padding: 1rem 1.15rem 1.15rem;
+	}
+	.apercu p {
+		margin: 0;
+	}
+	.apercu-titre {
+		font-family: 'Playfair Display', Georgia, serif;
+		font-size: 1.1rem;
+		line-height: 1.3;
+		color: rgb(var(--black));
+	}
+	.apercu .apercu-date {
+		margin-top: 0.35rem;
+		font-size: 0.68rem;
+		letter-spacing: 0.14em;
+		text-transform: uppercase;
+		color: var(--accent);
+	}
+	.apercu .apercu-resume {
+		margin-top: 0.7rem;
+		font-size: 0.88rem;
+		line-height: 1.55;
+		color: rgb(var(--gray-dark));
+	}
+	@media (hover: none), (pointer: coarse) {
+		.apercu {
+			display: none;
+		}
+	}
+
 	@media (max-width: 720px) {
 		.colonnes {
 			grid-template-columns: 1fr;
@@ -295,7 +417,8 @@ const jourMois = (date: Date) => date.toLocaleDateString('fr-FR', { day: 'numeri
 	@media (prefers-reduced-motion: reduce) {
 		.vignette img,
 		.titre,
-		.repere::after {
+		.repere::after,
+		.apercu {
 			transition: none;
 		}
 		.frise a:hover .vignette img {
