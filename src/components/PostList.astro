@@ -1,6 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { photoDeCouverture } from '../lib/rubriques';
+import { photoDeCouverture, titreCourt } from '../lib/rubriques';
 
 interface Props {
 	posts: CollectionEntry<'blog'>[];
@@ -38,7 +38,7 @@ const { posts, eyebrow, title, subtitle } = Astro.props;
 								day: 'numeric',
 							})}
 						</time>
-						<h2>{post.data.title}</h2>
+						<h2>{titreCourt(post)}</h2>
 					</div>
 				</a>
 			</article>

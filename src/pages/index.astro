@@ -4,7 +4,7 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import { AUTEUR, MUSEE, SITE_DESCRIPTION, SITE_TITLE } from '../consts';
-import { estJournees, parDate, photoDeCouverture } from '../lib/rubriques';
+import { estJournees, parDate, photoDeCouverture, titreCourt } from '../lib/rubriques';
 
 const posts = (await getCollection('blog')).sort(parDate);
 
@@ -87,7 +87,7 @@ const jourMois = (date: Date) => date.toLocaleDateString('fr-FR', { day: 'numeri
 													)}
 												</span>
 												<span class="texte">
-													<span class="titre">{post.data.title}</span>
+													<span class="titre">{titreCourt(post)}</span>
 													<time datetime={post.data.pubDate.toISOString()}>
 														{jourMois(post.data.pubDate)}
 													</time>

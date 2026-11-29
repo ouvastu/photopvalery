@@ -58,3 +58,12 @@ export function resume(post: CollectionEntry<'blog'>, max = 158) {
 	const coupe = texte.slice(0, max - 1);
 	return coupe.slice(0, coupe.lastIndexOf(' ')).replace(/[\s,;:–—-]+$/, '') + '…';
 }
+
+/** Titre pour les listes (accueil, Expositions) : sans la mention « au musée Paul Valéry », déjà donnée par le site. */
+export function titreCourt(post: CollectionEntry<'blog'>) {
+	return post.data.title
+		.replace(/ au musée[  ]Paul Valéry(, Sète)?$/, '')
+		.replace(/ ?\/ ?musée Paul Valéry$/, '')
+		.replace(/, musée Paul Valéry (\d.*)$/, ', $1')
+		.replace(/\. Musée Paul Valéry, Sète le (.*)$/, ', $1');
+}
