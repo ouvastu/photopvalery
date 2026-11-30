@@ -10,6 +10,8 @@ export interface Personne {
 	tri?: string;
 	categorie: Categorie;
 	role: string;
+	/** Photo imposée (nom de fichier dans public/images), à la place du choix automatique. */
+	photo?: string;
 	/** Texte cherché dans les articles, quand il diffère du nom. */
 	cle?: string;
 }
@@ -44,7 +46,7 @@ export const PERSONNES: Personne[] = [
 	{ nom: 'Grisor', tri: 'Grisor', categorie: 'artistes', role: 'Dominic Grisor, artiste lillois, exposé à la première édition de « 4 à 4 » (2014)' },
 	{ nom: 'Marcel Gromaire', categorie: 'artistes', role: 'Peintre, « L’élégance de la force » (2019)' },
 	{ nom: 'Orsten Groom', categorie: 'artistes', role: 'Peintre, « Volcan du coma » (2023-2024)' },
-	{ nom: 'Jean Hugo', categorie: 'artistes', role: 'Peintre et décorateur, « Entre ciel et terre » (2024)' },
+	{ nom: 'Jean Hugo', photo: 'hugo-salles-001.webp', categorie: 'artistes', role: 'Peintre et décorateur, « Entre ciel et terre » (2024)' },
 	{ nom: 'Louis Jammes', categorie: 'artistes', role: 'Photographe et peintre de la Figuration libre (2015)' },
 	{ nom: 'Isabelle Leduc', categorie: 'artistes', role: 'Artiste, exposée à « 4 à 4 » en 2020' },
 	{ nom: 'Liu Zhengyong', tri: 'Liu', categorie: 'artistes', role: 'Peintre pékinois, exposé à la première édition de « 4 à 4 » (2014)' },
@@ -104,7 +106,7 @@ export const PERSONNES: Personne[] = [
 	{ nom: 'Antonietta Sanna', categorie: 'intervenants', role: 'Universitaire italienne, Journées Paul Valéry 2019 et 2022' },
 	{ nom: 'Georges Sebbag', categorie: 'intervenants', role: 'Philosophe, spécialiste du surréalisme, Journées Paul Valéry 2024' },
 	{ nom: 'Masanori Tsukamoto', categorie: 'intervenants', role: 'Universitaire japonais, Journées Paul Valéry 2024' },
-	{ nom: 'Philippe Vergès', categorie: 'intervenants', role: 'Professeur, anime l’« Agora lycéenne » au lycée Paul Valéry' },
+	{ nom: 'Philippe Vergès', photo: 'jpv2024-sam1-017.webp', categorie: 'intervenants', role: 'Professeur, anime l’« Agora lycéenne » au lycée Paul Valéry' },
 	{ nom: 'Bernard Vouilloux', categorie: 'intervenants', role: 'Universitaire, « Les digressions de Valéry sur les peintres » (2019)' },
 	{ nom: 'Benedetta Zaccarello', categorie: 'intervenants', role: 'Philosophe, « Spectres d’Europe » (2022)' },
 
@@ -114,11 +116,11 @@ export const PERSONNES: Personne[] = [
 	{ nom: 'Delphine Chomel', categorie: 'musiciens', role: 'Violon et voix, Journées Paul Valéry 2020' },
 	{ nom: 'Pascal Delalée', categorie: 'musiciens', role: 'Violon, Journées Paul Valéry 2019' },
 	{ nom: 'Hugo Dori', categorie: 'musiciens', role: 'Basse, « Crépuscule de l’amour » (2019)' },
-	{ nom: 'Françoise Duffaud', categorie: 'musiciens', role: 'Violon, Journées Paul Valéry 2024' },
+	{ nom: 'Françoise Duffaud', photo: 'jpv2024-sam2-014.webp', categorie: 'musiciens', role: 'Violon, Journées Paul Valéry 2024' },
 	{ nom: 'Olivier-Roman Garcia', categorie: 'musiciens', role: 'Guitare, Journées Paul Valéry 2019' },
 	{ nom: 'Nicolas Grosso', categorie: 'musiciens', role: 'Musicien, Journées Paul Valéry 2022' },
 	{ nom: 'Valérie Eloïse Labro', categorie: 'musiciens', role: 'Spectacle-lecture « Crépuscule de l’amour » (2019)', cle: 'Valérie Eloïse' },
-	{ nom: 'Bertrand Mahieu', categorie: 'musiciens', role: 'Violon, Journées Paul Valéry 2024' },
+	{ nom: 'Bertrand Mahieu', photo: 'jpv2024-sam2-014.webp', categorie: 'musiciens', role: 'Violon, Journées Paul Valéry 2024' },
 	{ nom: 'Claire Menguy', categorie: 'musiciens', role: 'Violoncelle, Journées Paul Valéry 2022' },
 	{ nom: 'Roula Safar', categorie: 'musiciens', role: 'Mezzo-soprano, « Le Cimetière marin » chanté (2020)' },
 	{ nom: 'Frédérique Sonnet', categorie: 'musiciens', role: 'Flûte traversière et voix, Journées Paul Valéry 2020' },
