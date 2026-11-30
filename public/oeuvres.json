@@ -1,6 +1,7 @@
 {
 	"_lisezmoi": "Zones des œuvres identifiées sur les photos, affichées au survol dans la visionneuse. photos : nom du fichier -> [[œuvre, x, y, largeur, hauteur], …] en % de la photo.",
 	"oeuvres": {
+		"blais": ["Jean-Charles Blais", "Peinture sur affiches arrachées, 1982"],
 		"dora": ["Catherine Viollet", "« Dora Maar », 1982"],
 		"cerf": ["Rémi Blanchard", "« Le Cerf dans l'espace », 1981"],
 		"blanchard82": ["Rémi Blanchard", "« Sans titre », 1982"],
@@ -28,6 +29,13 @@
 		"mcewen": ["Samantha McEwen", "« Sans titre », 1982"]
 	},
 	"photos": {
+		"figlibre-salles-001.webp": [["blais", 7, 31, 15, 30]],
+		"figlibre-salles-002.webp": [["blais", 0, 0, 29, 90]],
+		"figlibre-salles-003.webp": [["blais", 0, 0, 16, 100]],
+		"figlibre-salles-007.webp": [["blais", 7, 0, 28, 98]],
+		"figlibre-salles-009.webp": [["blais", 7, 8, 34, 64]],
+		"figlibre-salles-012.webp": [["blais", 9, 27, 19, 37]],
+		"figlibre-salles-013.webp": [["blais", 9, 2, 39, 90]],
 		"figlibre-salles-004.webp": [["dora", 26, 33, 8, 14], ["cerf", 93, 10, 7, 70]],
 		"figlibre-salles-008.webp": [["dora", 33, 32, 8, 19]],
 		"figlibre-salles-011.webp": [["dora", 11, 24, 6, 21]],
