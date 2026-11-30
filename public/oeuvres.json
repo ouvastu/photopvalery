@@ -34,7 +34,9 @@
 		"premieramour": ["Hervé Di Rosa", "« Premier amour », 1984"],
 		"regisrio": ["Richard Di Rosa", "« Votez Régis Rio », 1982"],
 		"tseng-groupe": ["Tseng Kwong Chi", "« Portrait de groupe », 1984"],
-		"basquiat-corde": ["Louis Jammes", "« Basquiat à la corde », 1988"]
+		"basquiat-corde": ["Louis Jammes", "« Basquiat à la corde », 1988"],
+		"invasion": ["Hervé Di Rosa", "« Invasion », 1980"],
+		"lou-reed": ["Louis Jammes", "Portrait de Lou Reed, « Magic and Loss », 1990"]
 	},
 	"photos": {
 		"figlibre-salles-001.webp": [["blais", 7, 31, 15, 30], ["tizio", 37, 29, 15, 29], ["museehomme", 67, 19, 25, 44]],
@@ -68,7 +70,7 @@
 		"figlibre-salles-056.webp": [["triptyque", 80, 38, 18, 22]],
 		"figlibre-salles-058.webp": [["drapeaux", 79, 25, 21, 45]],
 		"figlibre-salles-059.webp": [["drapeaux", 93, 32, 7, 40]],
-		"figlibre-salles-064.webp": [["jammes6", 23, 33, 32, 43], ["jammes-photo", 71, 35, 12, 33], ["jammes-photo", 93, 22, 7, 60]],
+		"figlibre-salles-064.webp": [["jammes6", 23, 33, 32, 43], ["lou-reed", 71, 35, 12, 33], ["jammes-photo", 93, 22, 7, 60], ["basquiat-corde", 7, 41, 4, 22]],
 		"figlibre-salles-065.webp": [["jammes6", 70, 30, 26, 32]],
 		"figlibre-salles-068.webp": [["jammes6", 60, 22, 35, 52], ["basquiat-corde", 42, 31, 7, 24]],
 		"figlibre-salles-069.webp": [["jammes6", 61, 16, 38, 62], ["basquiat-corde", 46, 29, 8, 27]],
@@ -83,7 +85,7 @@
 		"figlibre-salles-078.webp": [["tseng", 17, 38, 18, 21], ["jammes-photo", 46, 37, 15, 24], ["crash", 80, 39, 14, 20]],
 		"figlibre-salles-079.webp": [["tseng", 50, 39, 13, 18], ["jammes-photo", 79, 35, 20, 31]],
 		"figlibre-salles-080.webp": [["zoiseau", 1, 28, 34, 28], ["haring", 50, 38, 6, 20], ["mcewen", 66, 38, 8, 20]],
-		"figlibre-salles-081.webp": [["tseng", 41, 44, 8, 12], ["crash", 83, 38, 15, 23]],
+		"figlibre-salles-081.webp": [["tseng", 41, 44, 8, 12], ["crash", 83, 38, 15, 23], ["lou-reed", 61, 37, 12, 24]],
 		"figlibre-salles-082.webp": [["zoiseau", 36, 44, 13, 12]],
 		"figlibre-salles-083.webp": [["mcewen", 75, 19, 20, 64]],
 		"figlibre-salles-084.webp": [["mcewen", 53, 24, 19, 55], ["basquiat", 40, 41, 6, 15]],
@@ -108,10 +110,10 @@
 		"figlibre-salles-109.webp": [["paf", 6, 6, 26, 75]],
 		"figlibre-salles-110.webp": [["paf", 36, 30, 13, 38]],
 		"figlibre-salles-112.webp": [["paf", 55, 9, 17, 63]],
-		"figlibre-salles-113.webp": [["vie", 55, 38, 17, 30]],
-		"figlibre-salles-115.webp": [["vie", 63, 36, 9, 25]],
+		"figlibre-salles-113.webp": [["vie", 55, 38, 17, 30], ["invasion", 91, 40, 3, 16]],
+		"figlibre-salles-115.webp": [["vie", 63, 36, 9, 25], ["invasion", 89, 40, 3, 16]],
 		"figlibre-salles-117.webp": [["vie", 58, 48, 10, 13]],
-		"figlibre-salles-118.webp": [["garcons", 90, 20, 10, 52], ["vie", 39, 40, 9, 17]],
-		"figlibre-salles-119.webp": [["garcons", 71, 15, 23, 63], ["vie", 16, 35, 14, 20]]
+		"figlibre-salles-118.webp": [["garcons", 90, 20, 10, 52], ["vie", 39, 40, 9, 17], ["invasion", 64, 41, 2.5, 12]],
+		"figlibre-salles-119.webp": [["garcons", 71, 15, 23, 63], ["vie", 16, 35, 14, 20], ["invasion", 46, 41, 2.5, 12]]
 	}
 }
