@@ -378,5 +378,5 @@ _Photographies : Gilles Hutchinson – Musée Paul Valéry, Sète, 2014._
 
 <figure class="photo-figure"><img src="/images/4a4-2014-vernissage-060.webp" alt="Une visiteuse seule face à la « Mappemonde » — « 4 à 4 », première édition, musée Paul Valéry, Sète, 2014 — © Gilles Hutchinson" loading="lazy" /><figcaption>Une visiteuse seule face à la « Mappemonde » — « 4 à 4 », première édition, musée Paul Valéry, Sète, 2014 — © Gilles Hutchinson</figcaption></figure>
 
-<figure class="photo-figure"><img src="/images/4a4-2014-vernissage-061.webp" alt="Deux hommes en conversation au café du musée — « 4 à 4 », première édition, musée Paul Valéry, Sète, 2014 — © Gilles Hutchinson" loading="lazy" /><figcaption>Deux hommes en conversation au café du musée — « 4 à 4 », première édition, musée Paul Valéry, Sète, 2014 — © Gilles Hutchinson</figcaption></figure>
+<figure class="photo-figure"><img src="/images/4a4-2014-vernissage-061.webp" alt="François Commeinhes, maire de Sète, en costume sombre, avec un invité en pull noir au café du musée — « 4 à 4 », première édition, musée Paul Valéry, Sète, 2014 — © Gilles Hutchinson" loading="lazy" /><figcaption>François Commeinhes, maire de Sète, en costume sombre, avec un invité en pull noir au café du musée — « 4 à 4 », première édition, musée Paul Valéry, Sète, 2014 — © Gilles Hutchinson</figcaption></figure>
 
