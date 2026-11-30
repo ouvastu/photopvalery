@@ -1,0 +1,184 @@
+---
+import { getCollection } from 'astro:content';
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_TITLE } from '../consts';
+import { CATEGORIES, PERSONNES, ancre, parCategorie } from '../data/personnes';
+import { parDate, titreCourt } from '../lib/rubriques';
+
+const posts = (await getCollection('blog')).sort(parDate);
+const texteDe = (p: (typeof posts)[number]) => (p.data.title + '\n' + (p.body ?? '')).replace(/&#39;/g, "'");
+const textes = posts.map((p) => ({ post: p, texte: texteDe(p) }));
+
+/** Articles où la personne est nommée (titre, introduction ou légendes), du plus récent au plus ancien. */
+const reportages = (cle: string) => textes.filter((t) => t.texte.includes(cle)).map((t) => t.post);
+
+const sections = CATEGORIES.map((c) => ({
+	...c,
+	personnes: parCategorie(c.id).map((p) => ({ ...p, id: ancre(p.nom), articles: reportages(p.cle ?? p.nom) })),
+}));
+---
+
+<!doctype html>
+<html lang="fr">
+	<head>
+		<BaseHead
+			title={`Artistes et personnalités — ${SITE_TITLE}`}
+			description="Les artistes, personnalités, intervenants, musiciens et comédiens photographiés par Gilles Hutchinson au Musée Paul Valéry de Sète, avec les reportages où ils apparaissent."
+		/>
+	</head>
+	<body>
+		<Header />
+		<main class="personnes">
+			<p class="eyebrow">Archives · Musée Paul Valéry</p>
+			<h1>Artistes et personnalités</h1>
+			<p class="lead">
+				{PERSONNES.length} personnes croisées au fil des reportages : les artistes exposés, les personnalités des vernissages, les intervenants, musiciens et comédiens des Journées Paul Valéry.
+			</p>
+			<nav class="sommaire" aria-label="Catégories">
+				{sections.map((s) => <a href={`#${s.id}`}>{s.titre} <span>{s.personnes.length}</span></a>)}
+			</nav>
+
+			{
+				sections.map((s) => (
+					<section id={s.id} class="categorie">
+						<h2>{s.titre}</h2>
+						<p class="intro">{s.intro}</p>
+						<ul class="fiches">
+							{s.personnes.map((p) => (
+								<li id={p.id} class="fiche">
+									<h3>{p.nom}</h3>
+									<p class="role">{p.role}</p>
+									{p.articles.length > 0 && (
+										<ul class="articles">
+											{p.articles.map((a) => (
+												<li>
+													<a href={`/blog/${a.id}/`}>{titreCourt(a)}</a>
+													<span class="annee">{a.data.pubDate.getFullYear()}</span>
+												</li>
+											))}
+										</ul>
+									)}
+								</li>
+							))}
+						</ul>
+					</section>
+				))
+			}
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	.personnes {
+		max-width: min(1100px, calc(100% - 2.5rem));
+	}
+	.eyebrow {
+		font-size: 0.78rem;
+		letter-spacing: 0.2em;
+		text-transform: uppercase;
+		color: var(--accent);
+		margin-bottom: 1rem;
+		font-weight: 500;
+	}
+	.lead {
+		font-size: 1.15rem;
+		font-family: 'Playfair Display', Georgia, serif;
+		line-height: 1.6;
+		color: rgb(var(--black));
+		max-width: 720px;
+	}
+	.sommaire {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.6rem;
+		margin: 2rem 0 1rem;
+	}
+	.sommaire a {
+		border: 1px solid rgb(var(--gray-light));
+		border-radius: 999px;
+		padding: 0.4rem 0.95rem;
+		font-size: 0.82rem;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+		color: rgb(var(--black));
+		text-decoration: none;
+		background: #fff;
+	}
+	.sommaire a:hover {
+		border-color: var(--accent);
+		color: var(--accent-dark);
+	}
+	.sommaire span {
+		color: rgb(var(--gray));
+		margin-left: 0.25rem;
+	}
+	.categorie {
+		margin-top: 3.5rem;
+		scroll-margin-top: 96px;
+	}
+	.categorie h2 {
+		margin-bottom: 0.3rem;
+		padding-bottom: 0.6rem;
+		border-bottom: 1px solid rgb(var(--gray-light));
+	}
+	.intro {
+		color: rgb(var(--gray));
+		font-size: 0.95rem;
+		margin-top: 0.8rem;
+	}
+	.fiches {
+		list-style: none;
+		padding: 0;
+		margin: 1.5rem 0 0;
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+		gap: 1rem;
+	}
+	.fiche {
+		background: #fff;
+		border: 1px solid rgb(var(--gray-light));
+		border-radius: 6px;
+		padding: 1.1rem 1.2rem 1rem;
+		scroll-margin-top: 96px;
+		margin: 0;
+	}
+	.fiche:target {
+		border-color: var(--accent);
+		box-shadow: var(--box-shadow);
+	}
+	.fiche h3 {
+		font-size: 1.15rem;
+		margin: 0 0 0.35rem;
+	}
+	.role {
+		font-size: 0.9rem;
+		line-height: 1.5;
+		color: rgb(var(--gray-dark));
+		margin: 0;
+	}
+	.articles {
+		list-style: none;
+		padding: 0.7rem 0 0;
+		margin: 0.8rem 0 0;
+		border-top: 1px solid rgb(var(--gray-light));
+		font-size: 0.85rem;
+		line-height: 1.45;
+	}
+	.articles li {
+		display: flex;
+		justify-content: space-between;
+		gap: 0.75rem;
+		margin: 0 0 0.35rem;
+	}
+	.articles a {
+		color: var(--accent-dark);
+	}
+	.annee {
+		color: rgb(var(--gray));
+		flex-shrink: 0;
+		font-variant-numeric: tabular-nums;
+	}
+</style>
