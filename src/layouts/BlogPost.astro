@@ -172,6 +172,81 @@ const jsonLd = {
 				animation: lb-tourne 0.9s linear infinite;
 				transition: opacity 0.2s ease 0.15s;
 			}
+			/* Zones des œuvres identifiées (public/oeuvres.json) : nom de l'artiste au survol */
+			.lb-zones {
+				position: absolute;
+				pointer-events: none;
+				display: none;
+			}
+			@media (hover: hover) and (pointer: fine) {
+				.lb-zones {
+					display: block;
+				}
+			}
+			.lb-overlay.is-loading .lb-zones {
+				display: none;
+			}
+			:global(.lb-zone) {
+				position: absolute;
+				pointer-events: auto;
+				border: 1px solid transparent;
+				border-radius: 2px;
+				cursor: help;
+				transition: border-color 0.15s ease, background-color 0.15s ease;
+			}
+			:global(.lb-zone:hover) {
+				border-color: rgba(255, 255, 255, 0.85);
+				background-color: rgba(255, 255, 255, 0.08);
+				box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
+				z-index: 2;
+			}
+			:global(.lb-bulle) {
+				position: absolute;
+				left: 50%;
+				bottom: calc(100% + 8px);
+				transform: translateX(-50%);
+				width: max-content;
+				max-width: 18rem;
+				padding: 0.45rem 0.7rem;
+				background: rgba(250, 249, 246, 0.97);
+				color: rgb(var(--black));
+				border: 1px solid rgb(var(--gray-light));
+				border-radius: 4px;
+				box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+				font-size: 0.85rem;
+				line-height: 1.35;
+				text-align: center;
+				opacity: 0;
+				visibility: hidden;
+				transition: opacity 0.15s ease;
+				pointer-events: none;
+			}
+			/* Œuvre collée au haut de la photo : la bulle se pose dans la zone, en haut */
+			:global(.lb-zone.en-haut .lb-bulle) {
+				bottom: auto;
+				top: 8px;
+			}
+			:global(.lb-zone.a-gauche .lb-bulle) {
+				left: 0;
+				transform: none;
+			}
+			:global(.lb-zone.a-droite .lb-bulle) {
+				left: auto;
+				right: 0;
+				transform: none;
+			}
+			:global(.lb-zone:hover .lb-bulle) {
+				opacity: 1;
+				visibility: visible;
+			}
+			:global(.lb-bulle strong) {
+				display: block;
+				font-weight: 600;
+			}
+			:global(.lb-bulle em) {
+				font-style: normal;
+				color: rgb(var(--gray-dark));
+			}
 			.lb-overlay.is-loading .lb-spinner {
 				opacity: 1;
 			}
@@ -347,6 +422,7 @@ const jsonLd = {
 			</div>
 			<figure class="lb-stage" id="lb-stage">
 				<img id="lb-img" class="lb-img" alt="" />
+				<div id="lb-zones" class="lb-zones" aria-hidden="true"></div>
 				<span class="lb-spinner" aria-hidden="true"></span>
 				<button id="lb-prev" class="lb-nav lb-prev" type="button" aria-label="Photo précédente">‹</button>
 				<button id="lb-next" class="lb-nav lb-next" type="button" aria-label="Photo suivante">›</button>
@@ -422,6 +498,7 @@ const jsonLd = {
 
 					counter.textContent = `${section.titre ? section.titre + ' · ' : ''}${courant + 1} / ${photos.length}`;
 					caption.textContent = legende(img);
+					poserZones(url);
 					lbImg.alt = img.alt || '';
 					marquerVignette();
 
@@ -445,6 +522,52 @@ const jsonLd = {
 					precharger(courant + 1);
 					precharger(courant - 1);
 				}
+
+				// Œuvres identifiées sur la photo : une zone par œuvre, nom de l'artiste au survol.
+				const zones = $('lb-zones');
+				let oeuvres = null;
+				const fichierDe = (url) => decodeURIComponent(url.split('?')[0].split('/').pop());
+				const avecOeuvres = sections.some((g) => g.photos.some((img) => /figlibre-/.test(source(img))));
+				const chargement = avecOeuvres
+					? fetch('/oeuvres.json').then((r) => (r.ok ? r.json() : null)).then((d) => (oeuvres = d)).catch(() => null)
+					: Promise.resolve(null);
+				function caler() {
+					// La couche des zones épouse exactement la photo affichée.
+					zones.style.left = lbImg.offsetLeft + 'px';
+					zones.style.top = lbImg.offsetTop + 'px';
+					zones.style.width = lbImg.offsetWidth + 'px';
+					zones.style.height = lbImg.offsetHeight + 'px';
+				}
+				function poserZones(url) {
+					zones.replaceChildren();
+					if (!avecOeuvres) return;
+					chargement.then(() => {
+						if (source(photos[courant]) !== url) return;
+						const liste = oeuvres?.photos?.[fichierDe(url)] || [];
+						zones.replaceChildren(...liste.map(([id, x, y, l, h]) => {
+							const [artiste, titre] = oeuvres.oeuvres[id] || [id, ''];
+							const z = document.createElement('span');
+							z.className = 'lb-zone' + (y < 18 ? ' en-haut' : '') +
+								(x + l / 2 < 18 ? ' a-gauche' : x + l / 2 > 82 ? ' a-droite' : '');
+							Object.assign(z.style, { left: x + '%', top: y + '%', width: l + '%', height: h + '%' });
+							const b = document.createElement('span');
+							b.className = 'lb-bulle';
+							const s = document.createElement('strong');
+							s.textContent = artiste;
+							b.append(s);
+							if (titre) {
+								const e = document.createElement('em');
+								e.textContent = titre;
+								b.append(e);
+							}
+							z.append(b);
+							return z;
+						}));
+						caler();
+					});
+				}
+				lbImg.addEventListener('load', caler);
+				window.addEventListener('resize', caler);
 
 				function lancer() {
 					arreter();
