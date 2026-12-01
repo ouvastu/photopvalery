@@ -61,6 +61,7 @@ export const PERSONNES: Personne[] = [
 	{ nom: 'Gérard Titus-Carmel', categorie: 'artistes', role: 'Peintre, « Forestières & autres arpents » (2022)' },
 	{ nom: 'Topolino', tri: 'Topolino', categorie: 'artistes', role: 'Marc Combas, dessinateur, frère de Robert Combas' },
 	{ nom: 'Auguste Chabaud', categorie: 'artistes', role: 'Peintre, « Fauve et expressionniste » (2012)' },
+	{ nom: 'Colette Richarme', categorie: 'artistes', role: 'Peintre, « La donation Colette Richarme » (2013)' },
 	{ nom: 'Louis Valtat', categorie: 'artistes', role: 'Peintre, « Indépendant et précurseur » (2011)' },
 	{ nom: 'Agnès Varda', categorie: 'artistes', role: 'Cinéaste, photographe et plasticienne, « Y’a pas que la mer » (2011-2012)' },
 	{ nom: 'Thomas Verny', categorie: 'artistes', role: 'Peintre, exposé au musée en 2023' },
