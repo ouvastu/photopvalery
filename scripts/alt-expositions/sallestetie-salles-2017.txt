@@ -1,0 +1,30 @@
+1|Vue d’ensemble de la première salle : une tenture tissée aux franges colorées, le texte de présentation, les vitrines de livres et, au fond, un buste sur socle
+3|La première salle vers les vitrines murales, le buste devant la fenêtre et une grande œuvre ovale grise sur le mur rouge
+6|Le texte d’accueil qui présente Salah Stétié comme un passeur entre l’Orient et l’Occident, à côté d’un petit portrait et d’une vitrine murale
+8|Vitrine murale de livres d’artistes et buste en bronze sur un socle blanc, devant la fenêtre
+10|La tenture tissée aux franges orange et le texte de présentation, avec l’enfilade des salles en perspective
+11|Le texte de présentation et une vitrine murale aux livres ouverts, jusqu’aux dessins colorés de l’étagère du haut
+13|La salle aux murs blancs et rouges : grande toile grise, toile jaune, sculpture de bois dressée et vitrines basses
+15|Vers le fond de la salle, la sculpture de bois devant la fenêtre et les œuvres accrochées sur le mur rouge
+17|Sur le mur blanc, une phrase de Salah Stétié, « L’homme est fait de la matière de l’arc-en-ciel », au-dessus d’une toile grise, d’une toile jaune et d’un paysage bleu
+18|Le mur rouge : un arbre noir sur fond blanc, de petites œuvres encadrées et un grand diptyque aux tons verts et gris
+19|Diptyque, dessin et petite peinture aux figures bleues sur le mur rouge, porte ouverte sur la salle voisine
+20|L’angle de la salle : grand dessin à compartiments, sculpture de bois, arbre noir et diptyque, au-dessus d’une vitrine basse
+21|Vitrines murales de livres d’artistes, buste sur socle devant la fenêtre et dessin aquarellé au mur
+22|La grande œuvre ovale grise, striée, accrochée sur le mur rouge à côté d’un dessin aquarellé et du buste
+24|Un grand portrait d’homme dessiné sur fond ocre, à côté d’une vitrine de livres
+25|Vitrine murale : livres ouverts, leporellos dépliés et gravures en noir et rouge
+27|Vitrine de livres d’artistes et grande œuvre aux tons ocre sur le mur blanc, à côté d’une peinture abstraite encadrée de noir
+28|La salle des dessins : grande œuvre ocre sur le mur blanc, dessins et portraits encadrés sur le mur rouge, vitrine au centre
+31|Sur le mur rouge, une suite de dessins aux couleurs vives et un portrait en noir et blanc, au-dessus d’une vitrine
+33|Le grand portrait d’homme sur fond ocre, sur une cloison blanche percée d’ouvertures vers les salles voisines
+36|Le portrait ocre, une œuvre aux formes sombres encadrée de noir et les vitrines murales de livres
+38|Vitrines murales de livres d’artistes et peinture aux bandes violettes et orangées
+40|Une toile sombre aux éclats roses, une œuvre aux formes noires sur fond doré et le grand portrait ocre
+41|Une longue vitrine murale, du livre ouvert sur un poème aux leporellos dépliés
+43|Gros plan sur une vitrine : un grand livre ouvert sur un poème imprimé en rouge et noir, gravures et leporellos
+46|Livres d’artistes ouverts sur leurs pages de poèmes et leurs gravures ; à gauche, « La Nuit d’Abou’l Qassim », de Salah Stétié et Albert Woda (Éditions de l’eau, 2014)
+50|Vitrine de livres ouverts : gravures en noir et rouge, leporello déplié et page en calligraphie arabe
+51|Vitrine de petits livres et de livres-objets, dessins colorés et calligraphies
+53|Livres ouverts sur des gravures, une rose et un portrait, dans une vitrine murale
+54|Une calligraphie arabe sur la page d’un grand livre ouvert, et la longue file des livres sous vitrine
