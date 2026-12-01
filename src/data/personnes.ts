@@ -68,6 +68,8 @@ export const PERSONNES: Personne[] = [
 	{ nom: 'Colette Richarme', categorie: 'artistes', role: 'Peintre, « La donation Colette Richarme » (2013)' },
 	{ nom: 'Joan Miró', categorie: 'artistes', role: 'Peintre, « Vers l’infiniment libre, vers l’infiniment grand » (2014)' },
 	{ nom: 'Jacques Clauzel', categorie: 'artistes', role: 'Peintre, « Donation Jacques Clauzel » (2014-2015)' },
+	{ nom: 'Max Ernst', categorie: 'artistes', role: 'Peintre surréaliste, « Max Ernst – Yves Tanguy : deux visions du surréalisme » (2016)' },
+	{ nom: 'Yves Tanguy', categorie: 'artistes', role: 'Peintre surréaliste, « Max Ernst – Yves Tanguy : deux visions du surréalisme » (2016)' },
 	{ nom: 'Louis Valtat', categorie: 'artistes', role: 'Peintre, « Indépendant et précurseur » (2011)' },
 	{ nom: 'Agnès Varda', categorie: 'artistes', role: 'Cinéaste, photographe et plasticienne, « Y’a pas que la mer » (2011-2012)' },
 	{ nom: 'Thomas Verny', categorie: 'artistes', role: 'Peintre, exposé au musée en 2023' },
