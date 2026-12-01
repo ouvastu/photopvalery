@@ -26,7 +26,7 @@ export const CATEGORIES: { id: Categorie; titre: string; intro: string }[] = [
 
 export const PERSONNES: Personne[] = [
 	// Artistes
-	{ nom: 'Bashar Alhroub', categorie: 'artistes', role: 'Artiste, exposé à « 4 à 4 » en 2020' },
+	{ nom: 'Bashar Alhroub', categorie: 'artistes', role: 'Peintre, exposé à « 4 à 4 » en 2020 puis seul avec « Arborescences » en 2024' },
 	{ nom: 'Brigitte Aubignac', categorie: 'artistes', role: 'Peintre, exposée à « En regard » (2024-2025)' },
 	{ nom: 'Vincent Bioulès', categorie: 'artistes', role: 'Peintre, auteur du portrait de Paul Valéry acquis par le musée en 2021' },
 	{ nom: 'Jean-Charles Blais', categorie: 'artistes', role: 'Peintre, présent dans « La Figuration libre » (2015)' },
@@ -52,7 +52,7 @@ export const PERSONNES: Personne[] = [
 	{ nom: 'Liu Zhengyong', tri: 'Liu', categorie: 'artistes', role: 'Peintre pékinois, exposé à la première édition de « 4 à 4 » (2014)' },
 	{ nom: 'Albert Marquet', categorie: 'artistes', role: 'Peintre, « La Méditerranée d’une rive à l’autre » (2019)', cle: 'Marquet' },
 	{ nom: 'Jean-Luc Parant', categorie: 'artistes', role: 'Poète et sculpteur des boules et des yeux (1944-2022)' },
-	{ nom: 'Pierre-Luc Poujol', categorie: 'artistes', role: 'Artiste, exposé à « 4 à 4 » en 2020' },
+	{ nom: 'Pierre-Luc Poujol', categorie: 'artistes', role: 'Peintre, exposé à « 4 à 4 » en 2020 puis seul avec « Arborescences » en 2024' },
 	{ nom: 'Nazanin Pouyandeh', categorie: 'artistes', role: 'Peintre, exposée à « En regard » (2024-2025)' },
 	{ nom: 'Martial Raysse', categorie: 'artistes', role: 'Peintre et sculpteur, « Œuvres récentes » (2023)' },
 	{ nom: 'Nissrine Seffar', categorie: 'artistes', role: 'Artiste, exposée à « 4 à 4 » en 2022' },
