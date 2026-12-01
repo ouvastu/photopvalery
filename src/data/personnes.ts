@@ -55,6 +55,7 @@ export const PERSONNES: Personne[] = [
 	{ nom: 'Isabelle Leduc', categorie: 'artistes', role: 'Artiste, exposée à « 4 à 4 » en 2020' },
 	{ nom: 'Liu Zhengyong', tri: 'Liu', categorie: 'artistes', role: 'Peintre pékinois, exposé à la première édition de « 4 à 4 » (2014)' },
 	{ nom: 'Albert Marquet', categorie: 'artistes', role: 'Peintre, « La Méditerranée d’une rive à l’autre » (2019)', cle: 'Marquet' },
+	{ nom: 'Pierre Nocca', categorie: 'artistes', role: 'Sculpteur sétois (1916-2016), auteur de la Fontaine du Pouffre, « Les figures du temps » (2016)' },
 	{ nom: 'Jean-Luc Parant', categorie: 'artistes', role: 'Poète et sculpteur des boules et des yeux (1944-2022)' },
 	{ nom: 'Pierre-Luc Poujol', categorie: 'artistes', role: 'Peintre, exposé à « 4 à 4 » en 2020 puis seul avec « Arborescences » en 2024' },
 	{ nom: 'Nazanin Pouyandeh', categorie: 'artistes', role: 'Peintre, exposée à « En regard » (2024-2025)' },
