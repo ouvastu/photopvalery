@@ -81,6 +81,7 @@ export const PERSONNES: Personne[] = [
 	{ nom: 'Colette Soulages', categorie: 'personnalites', role: 'Épouse de Pierre Soulages' },
 	{ nom: 'Stéphane Tarroux', categorie: 'personnalites', role: 'Directeur du musée Paul Valéry, commissaire d’expositions' },
 	{ nom: 'Antoine Valéry', categorie: 'personnalites', role: 'Présent aux Journées Paul Valéry 2022' },
+	{ nom: 'Salah Stétié', categorie: 'personnalites', role: 'Poète, « Salah Stétié et les peintres » (2012-2013), donateur du musée en 2017' },
 	{ nom: 'Maïthé Vallès-Bled', categorie: 'personnalites', role: 'Directrice du musée Paul Valéry et commissaire de nombreuses expositions' },
 
 	// Intervenants
