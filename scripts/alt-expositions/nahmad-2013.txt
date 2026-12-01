@@ -95,45 +95,45 @@
 001|Au pied de l'affiche de l'exposition, un homme indique le chemin du musée
 002|Les invités montent à pied du parking vers le musée, la mer et le port au fond
 003|Derrière la vitre, la foule des invités se presse dans le hall d'entrée
-004|Une petite fille dans les bras d'une invitée en rouge, saluée par une femme aux cheveux bouclés
+004|Une petite fille dans les bras d'une invitée en rouge, saluée par Maïthé Vallès-Bled
 005|Une invitée blonde en noir, boucles d'oreilles en perle, le regard tourné vers l'entrée
-006|L'homme à lunettes en veste sombre et chemise rayée s'entretient avec des invités
-007|Accolade entre l'homme à la chemise rayée et un invité en chemise bleue
+006|François Commeinhes s'entretient avec des invités dans la salle d'accueil
+007|Accolade entre François Commeinhes et un invité en chemise bleue
 008|Des invitées patientent dans la foule avant les discours
 009|Des invitées dans la salle d'accueil, l'une en robe grise à col perlé
 010|Un homme en chemise blanche, lunettes sur la tête, parmi les invités
 011|Le même homme en chemise blanche, au centre de la salle d'accueil
-012|Au pupitre, l'homme à la chemise rayée ouvre les discours, la femme aux cheveux bouclés à côté de lui
-013|L'orateur au pupitre aux couleurs de Sète, les invités du premier rang alignés
-014|L'orateur prononce son discours, le premier rang l'écoute
-015|Gros plan sur l'orateur au micro, la femme aux cheveux bouclés derrière lui
-016|L'orateur au pupitre, les mains posées sur ses notes
-017|L'orateur de profil devant une salle comble
-018|L'orateur, et la foule des invités qui remplit la salle jusqu'à l'escalier
-019|L'orateur lit ses notes, les invités l'écoutent en silence
-020|La femme aux cheveux bouclés, en veste noire brodée, prend la parole au micro
-021|La femme aux cheveux bouclés parle au micro, l'orateur précédent à sa gauche
-022|Son discours devant une salle pleine, un garçon au premier rang
+012|Au pupitre, François Commeinhes, maire de Sète, ouvre les discours, Maïthé Vallès-Bled à côté de lui
+013|François Commeinhes au pupitre aux couleurs de Sète, les invités du premier rang alignés
+014|François Commeinhes prononce son discours, le premier rang l'écoute
+015|Gros plan sur François Commeinhes au micro, Maïthé Vallès-Bled derrière lui
+016|François Commeinhes au pupitre, les mains posées sur ses notes
+017|François Commeinhes de profil devant une salle comble
+018|François Commeinhes, et la foule des invités qui remplit la salle jusqu'à l'escalier
+019|François Commeinhes lit ses notes, les invités l'écoutent en silence
+020|Maïthé Vallès-Bled, directrice du musée et commissaire de l'exposition, prend la parole au micro
+021|Maïthé Vallès-Bled parle au micro, François Commeinhes à sa gauche
+022|Le discours de Maïthé Vallès-Bled devant une salle pleine, un garçon au premier rang
 023|Vue large du discours : la salle comble, le pupitre transparent au centre
 024|La salle écoute le discours, les grandes baies vitrées à droite
-025|La femme aux cheveux bouclés, micro en main, au milieu de son discours
-026|Elle poursuit son discours devant les premiers rangs
+025|Maïthé Vallès-Bled, micro en main, au milieu de son discours
+026|Maïthé Vallès-Bled poursuit son discours devant les premiers rangs
 027|La foule des invités face à elle, jusqu'au fond de la salle
 028|Fin du discours, la salle l'écoute toujours
-029|Vue de dos : la femme aux cheveux bouclés face à la salle pleine et aux baies vitrées
-030|Dans l'escalier, la femme aux cheveux bouclés et l'homme à la chemise rayée montent vers les salles
-031|Arrivée dans les salles : la femme aux cheveux bouclés guide un petit groupe
-032|Elle commente un tableau à l'homme à la chemise rayée
-033|Dans la salle, elle montre une toile en parlant avec les mains
-034|Échanges devant un petit paysage, une invitée en robe dos nu au premier plan
+029|Vue de dos : Maïthé Vallès-Bled face à la salle pleine et aux baies vitrées
+030|Dans l'escalier, Maïthé Vallès-Bled et François Commeinhes montent vers les salles
+031|Arrivée dans les salles : Maïthé Vallès-Bled guide un petit groupe
+032|Maïthé Vallès-Bled commente un tableau à François Commeinhes
+033|Dans la salle, Maïthé Vallès-Bled montre une toile à François Commeinhes en parlant avec les mains
+034|Maïthé Vallès-Bled et François Commeinhes devant un petit paysage, une invitée en robe dos nu au premier plan
 035|Détail : bracelets dorés et lunettes de soleil, sac à la main
-036|Devant un grand cadre doré, la femme aux cheveux bouclés commente une œuvre
+036|Devant un grand cadre doré, Maïthé Vallès-Bled commente une œuvre
 037|Les premiers visiteurs devant un paysage de sous-bois dans un cadre doré
 038|Des visiteuses penchées sur le sous-bois, de dos
 039|Un homme aux cheveux blancs devant un grand paysage d'arbres
 040|Le grand paysage d'arbres, le visiteur de dos parmi les autres
 041|La foule se presse dans les salles, un homme en polo noir au premier plan
-042|La femme aux cheveux bouclés en discussion avec un groupe d'invitées
+042|Maïthé Vallès-Bled en discussion avec un groupe d'invitées
 043|Des invitées, l'une avec une écharpe rouge, devant les marines
 044|Les mêmes invitées devant un port dans un cadre doré
 045|La salle des marines envahie par les invités
@@ -166,7 +166,7 @@
 072|Les invités circulent entre les salles en fin de visite
 073|Une visiteuse au sac blanc et rouge se penche vers l'arbre en fleurs
 074|Un groupe de visiteurs à l'entrée d'une salle, un nu debout au fond
-075|L'homme à la chemise rayée sourit, à côté d'une invitée blonde en bleu marine
+075|François Commeinhes sourit, à côté d'une invitée blonde en bleu marine
 076|Des visiteuses devant une grande scène sombre dans un cadre doré
 077|Une visiteuse montre un tableau aux autres, la salle sombre derrière
 078|Le portrait de femme en rouge au jabot, une invitée en robe dos nu au premier plan
@@ -207,7 +207,7 @@
 113|Un homme aux cheveux gris et une invitée blonde aux cheveux bouclés en robe bleue
 114|Une invitée en chemise fleurie assise dans le jardin
 115|Détail : des mains et un verre en pleine conversation
-116|La femme aux cheveux bouclés en veste noire brodée, debout sur la terrasse
+116|Maïthé Vallès-Bled en veste noire brodée, debout sur la terrasse
 117|Un jeune homme en veste noire et une invitée en noir, sous les lampes de la cafétéria
 118|Un plateau de verres traverse la cafétéria
 119|Une invitée aux boucles d'oreilles dorées, la main devant la bouche
