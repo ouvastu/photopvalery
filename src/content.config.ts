@@ -17,6 +17,8 @@ const blog = defineCollection({
 			pubDate: z.coerce.date(),
 			updatedDate: z.coerce.date().optional(),
 			heroImage: z.optional(image()),
+			// « format » : vignettes des galeries au format d'origine (verticales et horizontales), sans recadrage
+			vignettes: z.enum(['format']).optional(),
 		}),
 });
 

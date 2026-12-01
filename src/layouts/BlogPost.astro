@@ -13,7 +13,7 @@ type Props = CollectionEntry<'blog'>['data'] & {
 	nbPhotos?: number;
 };
 
-const { title, description, pubDate, updatedDate, heroImage, categories, partage, nbPhotos } = Astro.props;
+const { title, description, pubDate, updatedDate, heroImage, categories, partage, nbPhotos, vignettes } = Astro.props;
 const rubrique = categories.includes(JOURNEES) ? '/journees-paul-valery' : '/blog';
 const resumePage = description || `Reportage photographique de Gilles Hutchinson : ${title}.`;
 const adresse = new URL(Astro.url.pathname, Astro.site).href;
@@ -386,7 +386,7 @@ const jsonLd = {
 				<div class="hero-image">
 					{heroImage && <Image width={1020} height={510} src={heroImage} alt="" />}
 				</div>
-				<div class="prose">
+				<div class={vignettes === 'format' ? 'prose vignettes-format' : 'prose'}>
 					<div class="title">
 						<div class="date">
 							<FormattedDate date={pubDate} />

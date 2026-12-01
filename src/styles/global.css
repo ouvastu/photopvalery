@@ -121,6 +121,31 @@ article img {
 	clip: rect(0 0 0 0);
 	white-space: nowrap;
 }
+/* Vignettes au format d'origine (front matter « vignettes: format ») :
+   rangées justifiées, chaque photo garde ses proportions, verticales comme horizontales.
+   --r = largeur / hauteur, posé par src/lib/galerie.mjs. */
+.vignettes-format .galerie {
+	--hauteur: 230px;
+	display: flex;
+	flex-wrap: wrap;
+}
+.vignettes-format .galerie::after {
+	/* la dernière rangée n'est pas étirée */
+	content: '';
+	flex-grow: 1000;
+}
+.vignettes-format .galerie figure.photo-figure {
+	flex: var(--r, 1.5) 1 calc(var(--r, 1.5) * var(--hauteur));
+}
+.vignettes-format .galerie figure.photo-figure img {
+	aspect-ratio: auto;
+	height: auto;
+}
+@media (max-width: 720px) {
+	.vignettes-format .galerie {
+		--hauteur: 95px;
+	}
+}
 @media (max-width: 720px) {
 	.galerie {
 		grid-template-columns: repeat(2, minmax(0, 1fr));

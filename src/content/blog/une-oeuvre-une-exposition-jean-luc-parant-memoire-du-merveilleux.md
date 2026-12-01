@@ -4,6 +4,7 @@ pubDate: 2015-12-01
 categories:
   - "exposition"
 coverImage: "parant2015-salles-012.webp"
+vignettes: "format"
 ---
 
 De décembre 2015 au 28 février 2016, le **Musée Paul Valéry de Sète** confiait toute une salle à **Jean-Luc Parant** (1944-2022) pour **« Mémoire du merveilleux »**. L’installation ouvrait « Une œuvre, une exposition », un cycle où le musée consacre chaque accrochage à une seule création.

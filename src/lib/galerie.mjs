@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 
 const RATIO_PANORAMA = 1.9;
 const FIGURE = /<figure class="photo-figure"><img ([^>]*?)\s*\/?>([\s\S]*?)<\/figure>/g;
-const SUITE_DE_FIGURES = /(?:<figure class="photo-figure[^"]*">[\s\S]*?<\/figure>\s*)+/g;
+const SUITE_DE_FIGURES = /(?:<figure class="photo-figure[^"]*"[^>]*>[\s\S]*?<\/figure>\s*)+/g;
 
 export function transformer(html, dimensions) {
 	let n = 0;
@@ -28,7 +28,7 @@ export function transformer(html, dimensions) {
 			.replace(/\b(loading|decoding|width|height)="[^"]*"\s*/g, '')
 			.trim();
 		const classe = dim.w / dim.h >= RATIO_PANORAMA ? 'photo-figure panorama' : 'photo-figure';
-		return `<figure class="${classe}"><img src="${vignette}" data-full="${src}" width="${dim.w}" height="${dim.h}" ${autres} loading="lazy" decoding="async">${reste}</figure>`;
+		return `<figure class="${classe}" style="--r:${(dim.w / dim.h).toFixed(3)}"><img src="${vignette}" data-full="${src}" width="${dim.w}" height="${dim.h}" ${autres} loading="lazy" decoding="async">${reste}</figure>`;
 	});
 	const resultat = avecVignettes.replace(SUITE_DE_FIGURES, (suite) => {
 		const fin = suite.match(/\s*$/)[0];
