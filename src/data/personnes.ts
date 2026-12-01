@@ -74,6 +74,7 @@ export const PERSONNES: Personne[] = [
 	{ nom: 'Yves Tanguy', categorie: 'artistes', role: 'Peintre surréaliste, « Max Ernst – Yves Tanguy : deux visions du surréalisme » (2016)' },
 	{ nom: 'Rémi Sautet', categorie: 'artistes', role: 'Artiste et vidéaste, « Les bois du bateau, hommage à Georges Brassens » (2016-2017)' },
 	{ nom: 'Fabien Docet', categorie: 'artistes', role: 'Sculpteur, « Les bois du bateau, hommage à Georges Brassens » (2016-2017)' },
+	{ nom: 'El Greco', tri: 'Greco', categorie: 'artistes', role: 'Peintre, « L’Immaculée Conception de la chapelle Oballe » (2017)' },
 	{ nom: 'Louis Valtat', categorie: 'artistes', role: 'Peintre, « Indépendant et précurseur » (2011)' },
 	{ nom: 'Agnès Varda', categorie: 'artistes', role: 'Cinéaste, photographe et plasticienne, « Y’a pas que la mer » (2011-2012)' },
 	{ nom: 'Thomas Verny', categorie: 'artistes', role: 'Peintre, exposé au musée en 2023' },
