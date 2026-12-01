@@ -63,6 +63,7 @@ export const PERSONNES: Personne[] = [
 	{ nom: 'Auguste Chabaud', categorie: 'artistes', role: 'Peintre, « Fauve et expressionniste » (2012)' },
 	{ nom: 'Colette Richarme', categorie: 'artistes', role: 'Peintre, « La donation Colette Richarme » (2013)' },
 	{ nom: 'Joan Miró', categorie: 'artistes', role: 'Peintre, « Vers l’infiniment libre, vers l’infiniment grand » (2014)' },
+	{ nom: 'Jacques Clauzel', categorie: 'artistes', role: 'Peintre, « Donation Jacques Clauzel » (2014-2015)' },
 	{ nom: 'Louis Valtat', categorie: 'artistes', role: 'Peintre, « Indépendant et précurseur » (2011)' },
 	{ nom: 'Agnès Varda', categorie: 'artistes', role: 'Cinéaste, photographe et plasticienne, « Y’a pas que la mer » (2011-2012)' },
 	{ nom: 'Thomas Verny', categorie: 'artistes', role: 'Peintre, exposé au musée en 2023' },
