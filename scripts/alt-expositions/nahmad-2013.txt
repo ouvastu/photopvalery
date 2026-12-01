@@ -1,0 +1,217 @@
+#salles
+001|Au-dessus du cimetière marin, une oriflamme de l'exposition reprend une toile d'enfants penchés sur une table, la mer en toile de fond
+002|L'oriflamme vue de plus près, entre deux cyprès, avec le voilier et les enfants penchés de l'affiche
+003|Le mur-titre à l'entrée : « Collection David et Ezra Nahmad, Impressionnisme et audaces du XIXe siècle »
+004|Le mur-titre de biais et, par l'ouverture blanche, la première salle aux tableaux éclairés
+005|Les cloisons d'entrée : le titre en lettres dorées, un long texte mural et l'enfilade des salles
+006|Un portrait sombre à collerette blanche près du texte d'introduction, le titre de l'exposition au fond
+007|Le titre vu de profil, un texte mural à droite et, au loin, une marine au voilier
+008|Une citation peinte sur la cloison et, dans l'embrasure, une petite marine au voilier
+009|Une salle de passage : textes muraux à gauche, trois petits tableaux sur le mur du fond
+010|Trois tableaux sur fond taupe — un paysage, une scène sombre, un portrait — à côté d'un texte mural
+011|Première salle : trois petits tableaux sombres sur une cloison, deux scènes de figures dans des cadres dorés à droite
+012|La cloison des trois petits tableaux, dont un cadre doré très ouvragé au centre, et un grand portrait en pied à droite
+013|Vue d'ensemble de la première salle : figures sombres, cadre ouvragé et, au fond, une marine claire
+014|Le cadre ouvragé au centre de trois tableaux, une marine claire sur la cloison du fond
+015|Le même mur de face, avec un grand portrait de femme en pied au premier plan à droite
+016|Panorama de la première salle, des figures sombres de gauche à la marine claire du fond
+017|Trois petits tableaux à gauche, deux scènes de figures à droite, l'enfilade des salles au centre
+018|Le petit tableau bleuté à droite du cadre ouvragé, une scène de figure dans un cadre doré plus loin
+019|Le cadre ouvragé et le petit tableau bleuté, une scène de nu dans un grand cadre doré à droite
+020|Le petit tableau bleuté seul, et le grand cadre doré d'une scène de nu près d'un pilier blanc
+021|Les trois petits tableaux de la première salle vus de face, le cadre ouvragé au milieu
+022|Les trois petits tableaux et, sur la cloison voisine, une scène sombre de figure nue
+023|La même enfilade vue un peu plus à droite, avec la grande scène sombre au premier plan
+024|Gros plan sur les trois petits tableaux : une figure sombre, le cadre ouvragé, une scène boisée
+025|Le cadre ouvragé et ses voisins, et une scène de nu dans un grand cadre doré sur la cloison de droite
+026|Deux grandes scènes sombres de figures nues côte à côte sur la cloison du fond
+027|Salle des portraits : une scène d'enfants autour d'une table, un petit tableau et un portrait de femme en rouge
+028|Un long mur de petits portraits et scènes intimes, dont une figure en bleu dans un cadre doré
+029|Un pastel de jardin à gauche, une petite scène de lecture au fond et une vue de rivière à droite
+030|Une visiteuse en noir devant une marine au ciel rose ; à gauche, un paysage d'arbres au bord de l'eau
+031|Un portrait de femme en rouge, une cloison et, à droite, une grande scène de nu allongé dans l'herbe
+032|Le paysage d'arbres au bord de l'eau et, plus loin, un voilier jaune près des grandes baies
+033|Le paysage d'arbres, une petite figure en noir sur une cloison, des marines au fond
+034|Une petite figure en noir, deux fillettes en bleu dans l'herbe et un portrait d'enfant
+035|Les deux fillettes dans l'herbe vues de biais, la salle claire derrière
+036|Une petite scène de toilette et un portrait de femme en rouge au foulard, debout, sur le mur rosé
+037|Une femme en bleu à gauche, un nu allongé dans l'herbe à droite, trois tableaux dans la salle du fond
+038|Une scène de figures à gauche, une petite scène intime et le portrait de femme en rouge sur le mur du fond
+039|Le banc au milieu de la salle des portraits, la scène des enfants à gauche, le portrait en rouge au fond
+040|Le portrait en rouge, un petit tableau et le grand nu allongé dans l'herbe vu de biais
+041|La salle des portraits vue en entier : petite scène intime, portrait en rouge et nu allongé
+042|Une femme en bleu assise dans un cadre doré, deux petits tableaux plus loin, une scène de lecture à droite
+043|Un passage vers une salle plus sombre où un tableau rouge occupe le mur du fond
+044|La femme en bleu, la scène de lecture et le passage vers la salle sombre
+045|La femme en bleu et la scène de lecture de plus près, un banc au premier plan
+046|Le même ensemble, avec la salle sombre et son tableau rouge visibles par l'ouverture
+047|Une cloison aux petits tableaux, la scène de lecture et l'entrée de la salle sombre à droite
+048|Salle aux éclairages tamisés : un arbre en fleurs aux touches colorées au centre, des paysages tout autour
+049|L'arbre en fleurs sur sa cloison, une vue de ville et une figure blanche dans les salles voisines
+050|L'arbre en fleurs entre deux piliers, un paysage vertical à droite
+051|L'arbre en fleurs à gauche, une grande scène rouge et verte sur le mur de droite
+052|Une figure blanche verticale, un petit paysage et la grande scène rouge et verte
+053|L'arbre en fleurs de face, une figure blanche et une scène de femmes à droite
+054|Panorama de la salle tamisée, de la vue de ville à la scène rouge et verte
+055|L'arbre en fleurs et une vue de ville à gauche, un petit tableau vert au fond
+056|La scène rouge et verte en grand cadre doré, la figure blanche plus loin
+057|La scène rouge et verte au premier plan, les cloisons et leurs tableaux en enfilade
+058|Vue large : l'arbre en fleurs, un paysage vertical et deux figures blanches au fond
+059|L'arbre en fleurs à gauche, un nu debout et un paysage vert sur les cloisons du fond
+060|Un portrait et un paysage sur la gauche, l'arbre en fleurs au loin, un nu debout à droite
+061|Un petit tableau sur le mur de gauche, l'arbre en fleurs au centre, un nu debout près d'une chaise
+062|Un paysage vert sur une cloison claire, deux paysages et un grand nu debout au fond
+063|Une cloison claire et son paysage vert, une vue de ville et une marine plus loin
+064|Grand nu féminin debout près d'une chaise, dans un cadre doré, les petits paysages de la salle à gauche
+065|La salle tamisée au complet, l'arbre en fleurs au centre et des toiles de chaque côté
+066|Une cloison blanche portant deux petits tableaux, un paysage de jardin sur le mur de droite
+067|La cloison blanche de profil, un petit portrait sombre et le paysage de jardin
+068|Un long couloir de toiles éclairées une à une, la cloison blanche à droite
+069|Le couloir vu dans l'autre sens, toiles alignées et cloison blanche au premier plan
+070|Une vue de ville animée, une figure, un nu debout et un portrait de femme sur les cloisons
+071|Une figure blanche sur une cloison, l'arbre en fleurs en biais, une vue de ville au centre
+072|L'arbre en fleurs de plus près et une vue de ville à la tour, aux couleurs pointillistes
+073|La vue de ville à la tour et l'arbre en fleurs, avec une marine au fond
+074|Deux visiteurs assis dans la salle claire, un paysage à gauche, les deux fillettes en bleu à droite
+075|Salle des marines : un arbre au bord de l'eau sur une cloison, des paysages sur le mur du fond
+076|L'arbre au bord de l'eau sur sa cloison, quatre petites marines plus loin
+077|Le même paysage d'arbre au bord de l'eau, de face, la porte vitrée à gauche
+078|Un couple assis devant les marines, dont un voilier blanc sur l'eau bleue
+079|Le couple sur le banc, de dos, au milieu des paysages d'eau et de ciel
+080|Le voilier blanc à droite, le couple assis et la salle baignée de lumière
+081|L'arbre au bord de l'eau à gauche, le couple assis devant deux marines
+082|Un grand paysage d'arbre dans un cadre ouvragé, la salle des marines derrière
+083|Le couple feuilletant un document sur le banc, des paysages au fond
+084|Une vue de rivière dans un cadre doré à gauche, le couple assis et le voilier blanc au loin
+085|Un port et un pont dans un cadre doré, deux marines claires plus loin
+086|Le couple sur le banc face au mur des marines, le voilier blanc à droite
+087|Une grande marine ouvragée à gauche, une vue de rivière et le couple assis au fond
+088|Deux marines sur un mur clair, une porte vitrée et une salle plus sombre à gauche
+089|Une longue salle aux petits paysages sombres, un portrait au turban dans un cadre ouvragé
+090|Un paysage d'arbres sombres à gauche et une rangée de petits tableaux tout le long du mur
+091|Un grand paysage sombre, un portrait au turban et, au fond, le mur-titre de l'exposition
+092|Une marine grise et un port sous un ciel clair, de part et d'autre d'une porte vitrée
+#vernissage
+001|Au pied de l'affiche de l'exposition, un homme indique le chemin du musée
+002|Les invités montent à pied du parking vers le musée, la mer et le port au fond
+003|Derrière la vitre, la foule des invités se presse dans le hall d'entrée
+004|Une petite fille dans les bras d'une invitée en rouge, saluée par une femme aux cheveux bouclés
+005|Une invitée blonde en noir, boucles d'oreilles en perle, le regard tourné vers l'entrée
+006|L'homme à lunettes en veste sombre et chemise rayée s'entretient avec des invités
+007|Accolade entre l'homme à la chemise rayée et un invité en chemise bleue
+008|Des invitées patientent dans la foule avant les discours
+009|Des invitées dans la salle d'accueil, l'une en robe grise à col perlé
+010|Un homme en chemise blanche, lunettes sur la tête, parmi les invités
+011|Le même homme en chemise blanche, au centre de la salle d'accueil
+012|Au pupitre, l'homme à la chemise rayée ouvre les discours, la femme aux cheveux bouclés à côté de lui
+013|L'orateur au pupitre aux couleurs de Sète, les invités du premier rang alignés
+014|L'orateur prononce son discours, le premier rang l'écoute
+015|Gros plan sur l'orateur au micro, la femme aux cheveux bouclés derrière lui
+016|L'orateur au pupitre, les mains posées sur ses notes
+017|L'orateur de profil devant une salle comble
+018|L'orateur, et la foule des invités qui remplit la salle jusqu'à l'escalier
+019|L'orateur lit ses notes, les invités l'écoutent en silence
+020|La femme aux cheveux bouclés, en veste noire brodée, prend la parole au micro
+021|La femme aux cheveux bouclés parle au micro, l'orateur précédent à sa gauche
+022|Son discours devant une salle pleine, un garçon au premier rang
+023|Vue large du discours : la salle comble, le pupitre transparent au centre
+024|La salle écoute le discours, les grandes baies vitrées à droite
+025|La femme aux cheveux bouclés, micro en main, au milieu de son discours
+026|Elle poursuit son discours devant les premiers rangs
+027|La foule des invités face à elle, jusqu'au fond de la salle
+028|Fin du discours, la salle l'écoute toujours
+029|Vue de dos : la femme aux cheveux bouclés face à la salle pleine et aux baies vitrées
+030|Dans l'escalier, la femme aux cheveux bouclés et l'homme à la chemise rayée montent vers les salles
+031|Arrivée dans les salles : la femme aux cheveux bouclés guide un petit groupe
+032|Elle commente un tableau à l'homme à la chemise rayée
+033|Dans la salle, elle montre une toile en parlant avec les mains
+034|Échanges devant un petit paysage, une invitée en robe dos nu au premier plan
+035|Détail : bracelets dorés et lunettes de soleil, sac à la main
+036|Devant un grand cadre doré, la femme aux cheveux bouclés commente une œuvre
+037|Les premiers visiteurs devant un paysage de sous-bois dans un cadre doré
+038|Des visiteuses penchées sur le sous-bois, de dos
+039|Un homme aux cheveux blancs devant un grand paysage d'arbres
+040|Le grand paysage d'arbres, le visiteur de dos parmi les autres
+041|La foule se presse dans les salles, un homme en polo noir au premier plan
+042|La femme aux cheveux bouclés en discussion avec un groupe d'invitées
+043|Des invitées, l'une avec une écharpe rouge, devant les marines
+044|Les mêmes invitées devant un port dans un cadre doré
+045|La salle des marines envahie par les invités
+046|Une invitée au sac orange discute, un homme à l'écharpe rouge au premier plan
+047|Des visiteuses de dos devant une marine
+048|Vue plongeante sur la salle des marines remplie d'invités
+049|Une foule dense entre les marines, une femme en bleu au centre
+050|Un visiteur au sac à dos et une invitée en robe léopard dans la salle des marines
+051|La grande salle comble, les toiles alignées au fond
+052|Une autre vue de la grande salle pleine d'invités
+053|Discussion animée entre invités, une femme en veste blanche au centre
+054|Un homme en veste rayée regarde une toile, le doigt sur la bouche
+055|Gros plan sur l'homme en veste rayée, absorbé
+056|Quatre visiteurs devant une vue de rivière en cadre doré
+057|Visiteurs devant deux marines, une fillette en blanc à gauche
+058|Une foule regarde les toiles le long d'un mur incurvé
+059|Des invités entre les cadres dorés, un homme en blouson rouge à droite
+060|Le même groupe vu de plus près, un homme en noir au crâne rasé
+061|Un homme en chemise grise contemple une marine
+062|Un petit garçon en bermuda rouge entraîne sa mère devant les marines
+063|Une visiteuse pointe du doigt un tableau, un groupe la suit
+064|Devant un paysage d'arbre, une invitée montre un détail du doigt
+065|Un homme à barbe grise et des invitées devant le paysage d'arbre
+066|Un visiteur se penche vers un petit tableau près de la fenêtre
+067|La salle des portraits pleine de monde, une invitée montre une toile
+068|Le portrait de femme en rouge au fond, une foule souriante devant
+069|La salle bondée, le portrait en rouge sur le mur du fond
+070|Le portrait en rouge domine une salle remplie d'invités
+071|Une invitée en veste brodée et pantalon rouge parmi les visiteurs
+072|Les invités circulent entre les salles en fin de visite
+073|Une visiteuse au sac blanc et rouge se penche vers l'arbre en fleurs
+074|Un groupe de visiteurs à l'entrée d'une salle, un nu debout au fond
+075|L'homme à la chemise rayée sourit, à côté d'une invitée blonde en bleu marine
+076|Des visiteuses devant une grande scène sombre dans un cadre doré
+077|Une visiteuse montre un tableau aux autres, la salle sombre derrière
+078|Le portrait de femme en rouge au jabot, une invitée en robe dos nu au premier plan
+079|Un homme au téléphone devant le portrait de femme en rouge
+080|Les enfants penchés sur une table, la toile de l'affiche, vue entre les visiteurs
+081|Une invitée au foulard turquoise devant le portrait de femme en rouge
+082|La foule à l'entrée d'une salle, un photographe en action au centre
+083|Une invitée en haut rose, de dos, devant un petit portrait sombre
+084|Un groupe devant un petit portrait d'enfant, une invitée blonde au centre
+085|Un homme en chemise blanche et des visiteuses devant les pastels
+086|Devant les deux fillettes dans l'herbe, l'invitée au haut rose de dos
+087|L'invitée au haut rose et son voisin, de profil, devant les fillettes
+088|Des visiteurs devant la toile des enfants penchés sur une table
+089|L'invitée au haut rose devant une jeune femme aux cheveux roux qui se coiffe
+090|Un visiteur au chapeau de paille et à la canne traverse la salle
+091|Le visiteur au chapeau de paille et sa famille devant une vue de rue ensoleillée
+092|Une invitée désigne une petite scène de toilette dans un cadre doré
+093|Des visiteurs devant deux fillettes penchées sur un livre
+094|Un homme en noir commente le grand nu allongé dans l'herbe
+095|Le groupe de visiteuses face au nu allongé
+096|Cocktail dans le jardin du musée, autour des tables nappées de blanc
+097|La foule des invités autour du buffet, sous la façade du musée
+098|Le jardin rempli de monde, la façade vitrée en arrière-plan
+099|Une longue file d'invités le long de la façade
+100|Dense foule autour des verres au buffet
+101|Les invités se servent au buffet en plein air
+102|Vue plongeante sur le jardin bondé, sous un grand arbre
+103|Le jardin et le bassin le long de la façade, noirs de monde
+104|Le jardin vu d'en haut, les invités verre à la main
+105|Le cocktail au bord du cimetière marin, la mer à l'horizon
+106|Les invités sur la terrasse, la mer entre les cyprès
+107|Un homme en chemise blanche assis près d'une table haute, une invitée en robe grise
+108|Une invitée aux cheveux blancs coupés au carré dans la foule
+109|Conversation entre invitées, l'une en veste beige
+110|Trois invités assis sur la terrasse : un homme en tee-shirt, un homme en veste et chemise rose à carreaux, une femme blonde
+111|Un plateau de verrines porté à bout de bras au-dessus des têtes
+112|Un autre plateau de verrines passe au-dessus des invités
+113|Un homme aux cheveux gris et une invitée blonde aux cheveux bouclés en robe bleue
+114|Une invitée en chemise fleurie assise dans le jardin
+115|Détail : des mains et un verre en pleine conversation
+116|La femme aux cheveux bouclés en veste noire brodée, debout sur la terrasse
+117|Un jeune homme en veste noire et une invitée en noir, sous les lampes de la cafétéria
+118|Un plateau de verres traverse la cafétéria
+119|Une invitée aux boucles d'oreilles dorées, la main devant la bouche
+120|La même invitée, surprise, entre deux interlocuteurs
+121|Un serveur en nœud papillon porte un plateau de verres
+122|Trois invités en conversation sous un arbre, à l'abri des feuillages
+123|Une invitée aux cheveux blancs, fleur rose dans les cheveux et écharpe rouge, avec un homme à lunettes
