@@ -25,6 +25,6 @@
 116|Salah Stétié entouré d’invités, l’un d’eux un livre à la main
 121|Les visiteurs devant les dessins et peintures accrochés aux murs
 146|Salah Stétié installé pour la séance de dédicace
-153|Salah Stétié dédicace un livre
-161|Salah Stétié en conversation animée avec un invité
+153|Salah Stétié dédicace un livre, face à Bruno Roy
+161|Salah Stétié en conversation animée avec l’éditeur Bruno Roy, fondateur de Fata Morgana
 163|Le verre de l’amitié à la Brasserie des Arts
