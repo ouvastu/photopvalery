@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 	<rect width="64" height="64" rx="12" fill="#8c6d46"/>
-	<text x="32" y="45" text-anchor="middle" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#fff" letter-spacing="-1">PV</text>
+	<path fill="#fff" d="M23 16h18l3.5 6H52a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4V26a4 4 0 0 1 4-4h7.5z"/>
+	<circle cx="32" cy="36" r="10" fill="#8c6d46"/>
+	<circle cx="32" cy="36" r="6" fill="#fff"/>
 </svg>
