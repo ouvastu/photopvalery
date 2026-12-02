@@ -29,6 +29,7 @@ export const PERSONNES: Personne[] = [
 	{ nom: 'Bashar Alhroub', categorie: 'artistes', role: 'Peintre, exposé à « 4 à 4 » en 2020 puis seul avec « Arborescences » en 2024' },
 	{ nom: 'Brigitte Aubignac', categorie: 'artistes', role: 'Peintre, exposée à « En regard » (2024-2025)' },
 	{ nom: 'Vincent Bioulès', categorie: 'artistes', role: 'Peintre, auteur du portrait de Paul Valéry acquis par le musée en 2021' },
+	{ nom: 'André Cervera', categorie: 'artistes', role: 'Peintre sétois, « Carambolages » (2026)' },
 	{ nom: 'Jean-Charles Blais', categorie: 'artistes', role: 'Peintre, présent dans « La Figuration libre » (2015)' },
 	{ nom: 'Rémi Blanchard', categorie: 'artistes', role: 'Peintre de la Figuration libre (2015)' },
 	{ nom: 'François Boisrond', categorie: 'artistes', role: 'Peintre de la Figuration libre, rétrospective au musée en 2022' },
