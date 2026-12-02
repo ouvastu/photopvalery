@@ -38,6 +38,7 @@ export const PERSONNES: Personne[] = [
 	{ nom: 'Antonio Gallego', categorie: 'artistes', role: 'Peintre, ancien du collectif Banlieue-Banlieue ; performance à la Nuit des musées 2017' },
 	{ nom: 'Robert Combas', categorie: 'artistes', role: 'Peintre sétois, figure de la Figuration libre ; « Robert Combas chante Sète et Brassens » (2021)' },
 	{ nom: 'Claudie Dadu', categorie: 'artistes', role: 'Artiste des dessins en cheveux, rencontre aux Journées Paul Valéry 2024' },
+	{ nom: 'Daniel Dezeuze', categorie: 'artistes', role: 'Peintre, cofondateur de Supports/Surfaces, « Œuvres récentes » (2025-2026)' },
 	{ nom: 'Jean Denant', categorie: 'artistes', role: 'Artiste sétois, exposé à la première édition de « 4 à 4 » (2014)' },
 	{ nom: 'Hervé Di Rosa', categorie: 'artistes', role: 'Peintre sétois, cofondateur de la Figuration libre' },
 	{ nom: 'Richard Di Rosa', categorie: 'artistes', role: 'Sculpteur, dit Buddy, de la Figuration libre' },
