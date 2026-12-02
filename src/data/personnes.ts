@@ -36,6 +36,7 @@ export const PERSONNES: Personne[] = [
 	{ nom: 'Cécile Borne', categorie: 'artistes', role: 'Artiste, exposée à « 4 à 4 » en 2020' },
 	{ nom: 'Alain Campos', categorie: 'artistes', role: 'Peintre, ancien du collectif Banlieue-Banlieue ; performance à la Nuit des musées 2017, « 4 à 4 » en 2022 (disparu en novembre 2022)' },
 	{ nom: 'Antonio Gallego', categorie: 'artistes', role: 'Peintre, ancien du collectif Banlieue-Banlieue ; performance à la Nuit des musées 2017' },
+	{ nom: 'Philippe Cognée', categorie: 'artistes', role: 'Peintre, « L’œuvre du temps » (2025)' },
 	{ nom: 'Robert Combas', categorie: 'artistes', role: 'Peintre sétois, figure de la Figuration libre ; « Robert Combas chante Sète et Brassens » (2021)' },
 	{ nom: 'Claudie Dadu', categorie: 'artistes', role: 'Artiste des dessins en cheveux, rencontre aux Journées Paul Valéry 2024' },
 	{ nom: 'Daniel Dezeuze', categorie: 'artistes', role: 'Peintre, cofondateur de Supports/Surfaces, « Œuvres récentes » (2025-2026)' },
