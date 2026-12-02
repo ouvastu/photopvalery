@@ -490,37 +490,80 @@ const jsonLd = {
 					return prechargees.get(url);
 				}
 
-				function afficher(i) {
+				// Passage d'une photo à l'autre : la photo sortante glisse de 100 px et s'efface,
+				// la suivante arrive du côté opposé en apparaissant (sens = 1 suivante, -1 précédente).
+				const mouvement = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+				const SORTIE = 250;
+				const ENTREE = 300;
+				const DECALAGE = 100;
+				let sortie = null;
+				const calques = () => [lbImg, zones, caption];
+				function stopper() {
+					calques().forEach((el) => el.getAnimations().forEach((a) => a.cancel()));
+				}
+				function sortir(sens) {
+					if (sortie) return sortie;
+					stopper();
+					const fin = { transform: `translateX(${-DECALAGE * sens}px)`, opacity: 0 };
+					const reglage = { duration: SORTIE, easing: 'ease-in', fill: 'forwards' };
+					const a = lbImg.animate([{}, fin], reglage);
+					zones.animate([{}, fin], reglage);
+					caption.animate([{}, { opacity: 0 }], reglage);
+					sortie = a.finished.catch(() => {}).then(() => { sortie = null; });
+					return sortie;
+				}
+				function entrer(sens) {
+					stopper();
+					const debut = { transform: `translateX(${DECALAGE * sens}px)`, opacity: 0 };
+					const reglage = { duration: ENTREE, easing: 'ease-out' };
+					lbImg.animate([debut, {}], reglage);
+					zones.animate([debut, {}], reglage);
+					caption.animate([{ opacity: 0 }, {}], reglage);
+				}
+
+				function afficher(i, sens = 0) {
 					courant = (i + photos.length) % photos.length;
 					const img = photos[courant];
 					const url = source(img);
 					const numero = ++demande;
 
 					counter.textContent = `${section.titre ? section.titre + ' · ' : ''}${courant + 1} / ${photos.length}`;
-					caption.textContent = legende(img);
-					poserZones(url);
-					lbImg.alt = img.alt || '';
 					marquerVignette();
 
 					const chargee = precharger(courant);
+					precharger(courant + 1);
+					precharger(courant - 1);
+					const glisser = sens && mouvement && overlay.classList.contains('is-open') && lbImg.getAttribute('src');
+
 					const poser = () => {
 						if (numero !== demande) return;
 						lbImg.src = url;
 						overlay.classList.remove('is-loading');
 					};
-					if (chargee.complete && chargee.naturalWidth) {
-						poser();
-					} else {
-						// En attendant la photo d'origine, on montre la vignette déjà chargée.
-						lbImg.src = img.currentSrc || img.src;
-						overlay.classList.add('is-loading');
-						chargee.addEventListener('load', poser, { once: true });
-						chargee.addEventListener('error', () => {
-							if (numero === demande) overlay.classList.remove('is-loading');
-						}, { once: true });
-					}
-					precharger(courant + 1);
-					precharger(courant - 1);
+					const montrer = () => {
+						if (numero !== demande) return;
+						caption.textContent = legende(img);
+						poserZones(url);
+						lbImg.alt = img.alt || '';
+						if (chargee.complete && chargee.naturalWidth) {
+							poser();
+						} else {
+							// En attendant la photo d'origine, on montre la vignette déjà chargée.
+							lbImg.src = img.currentSrc || img.src;
+							overlay.classList.add('is-loading');
+							chargee.addEventListener('load', poser, { once: true });
+							chargee.addEventListener('error', () => {
+								if (numero === demande) overlay.classList.remove('is-loading');
+							}, { once: true });
+						}
+						if (!glisser) return stopper();
+						// La nouvelle photo n'entre qu'une fois décodée, pour éviter un blanc.
+						lbImg.decode().catch(() => {}).then(() => {
+							if (numero === demande) entrer(sens);
+						});
+					};
+					if (glisser) sortir(sens).then(montrer);
+					else montrer();
 				}
 
 				// Œuvres identifiées sur la photo : une zone par œuvre, nom de l'artiste au survol.
@@ -571,7 +614,7 @@ const jsonLd = {
 
 				function lancer() {
 					arreter();
-					minuteur = setInterval(() => afficher(courant + 1), INTERVALLE);
+					minuteur = setInterval(() => afficher(courant + 1, 1), INTERVALLE);
 					btnPlay.textContent = '⏸ Pause';
 				}
 				function arreter() {
@@ -580,8 +623,8 @@ const jsonLd = {
 					btnPlay.textContent = '▶ Diaporama';
 				}
 				const bascule = () => (minuteur ? arreter() : lancer());
-				const precedente = () => { arreter(); afficher(courant - 1); };
-				const suivante = () => { arreter(); afficher(courant + 1); };
+				const precedente = () => { arreter(); afficher(courant - 1, -1); };
+				const suivante = () => { arreter(); afficher(courant + 1, 1); };
 
 				// Bande de vignettes de la section en bas de la visionneuse
 				function construireBande() {
@@ -603,7 +646,7 @@ const jsonLd = {
 							v.height = 64;
 						}
 						b.append(v);
-						b.addEventListener('click', () => { arreter(); afficher(k); });
+						b.addEventListener('click', () => { arreter(); afficher(k, Math.sign(k - courant)); });
 						strip.append(b);
 						return b;
 					});
@@ -705,8 +748,8 @@ const jsonLd = {
 						case 'Escape': fermer(); break;
 						case 'ArrowLeft': precedente(); break;
 						case 'ArrowRight': suivante(); break;
-						case 'Home': arreter(); afficher(0); break;
-						case 'End': arreter(); afficher(photos.length - 1); break;
+						case 'Home': arreter(); afficher(0, -1); break;
+						case 'End': arreter(); afficher(photos.length - 1, 1); break;
 						case ' ':
 							if (e.target.tagName !== 'BUTTON') { e.preventDefault(); bascule(); }
 							break;
