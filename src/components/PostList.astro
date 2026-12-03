@@ -81,6 +81,26 @@ const dateLongue = (d: Date) => d.toLocaleDateString('fr-FR', { year: 'numeric',
 </section>
 )}
 
+<script>
+	// Apparition des expositions au défilement (fondu + montée), comme sur la page des millésimes d'Angélus
+	const bandes = document.querySelectorAll<HTMLElement>('.millesime');
+	if (bandes.length && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+		document.documentElement.classList.add('anim-millesimes');
+		const obs = new IntersectionObserver(
+			(entrees) => {
+				for (const e of entrees) {
+					if (e.isIntersecting) {
+						e.target.classList.add('visible');
+						obs.unobserve(e.target);
+					}
+				}
+			},
+			{ rootMargin: '0px 0px -8% 0px' }
+		);
+		bandes.forEach((b) => obs.observe(b));
+	}
+</script>
+
 <style>
 	.page-header {
 		max-width: 720px;
@@ -242,7 +262,44 @@ const dateLongue = (d: Date) => d.toLocaleDateString('fr-FR', { year: 'numeric',
 	.millesime a:hover .lien {
 		border-bottom-color: var(--accent);
 	}
+	/* Une bande sur deux : photo à gauche, texte à droite */
+	.millesime:nth-child(even) .texte {
+		order: 2;
+		padding: 0 0 0 2.75rem;
+		text-align: left;
+	}
+	.millesime:nth-child(even) .photo {
+		order: 1;
+		padding: 0 2.75rem 0 0;
+	}
+	/* Apparition au défilement (classe posée par le script, donc rien de masqué sans JavaScript) */
+	:global(.anim-millesimes) .millesime {
+		opacity: 0;
+		transform: translate3d(0, 120px, 0);
+	}
+	:global(.anim-millesimes) .millesime.visible {
+		animation: monte 1s ease-out both;
+	}
+	@keyframes monte {
+		from {
+			opacity: 0;
+			transform: translate3d(0, 120px, 0);
+		}
+		to {
+			opacity: 1;
+			transform: none;
+		}
+	}
 	@media (max-width: 720px) {
+		.millesime:nth-child(even) .texte {
+			order: 2;
+			padding: 1.25rem 0 0;
+			text-align: center;
+		}
+		.millesime:nth-child(even) .photo {
+			order: 1;
+			padding: 0;
+		}
 		.millesimes::before {
 			display: none;
 		}
