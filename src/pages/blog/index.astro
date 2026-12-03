@@ -25,6 +25,7 @@ const posts = (await getCollection('blog')).filter((p) => !estJournees(p)).sort(
 				posts={posts}
 				eyebrow="Archives · Musée Paul Valéry"
 				title="Expositions"
+				variante="millesimes"
 				subtitle={`${posts.length} reportages photographiques consacrés aux expositions, accrochages et vernissages du musée.`}
 			/>
 		</main>

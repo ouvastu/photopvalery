@@ -1,15 +1,18 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { photoDeCouverture, titreCourt } from '../lib/rubriques';
+import { photoDeCouverture, resume, titreCourt } from '../lib/rubriques';
 
 interface Props {
 	posts: CollectionEntry<'blog'>[];
 	eyebrow: string;
 	title: string;
 	subtitle: string;
+	/** « millesimes » : une exposition par bande, année centrée sur un trait vertical, texte à gauche, photo à droite */
+	variante?: 'grille' | 'millesimes';
 }
 
-const { posts, eyebrow, title, subtitle } = Astro.props;
+const { posts, eyebrow, title, subtitle, variante = 'grille' } = Astro.props;
+const dateLongue = (d: Date) => d.toLocaleDateString('fr-FR', { year: 'numeric', month: 'long', day: 'numeric' });
 ---
 
 <div class="page-header">
@@ -18,6 +21,36 @@ const { posts, eyebrow, title, subtitle } = Astro.props;
 	<p class="subtitle">{subtitle}</p>
 </div>
 
+{variante === 'millesimes' ? (
+<section class="millesimes">
+	{
+		posts.map((post) => {
+			const photo = photoDeCouverture(post);
+			const texte = resume(post, 320);
+			return (
+				<article class="millesime">
+					<a href={`/blog/${post.id}/`}>
+						<p class="annee">{post.data.pubDate.getFullYear()}</p>
+						<div class="colonnes">
+							<div class="texte">
+								<time datetime={post.data.pubDate.toISOString()}>{dateLongue(post.data.pubDate)}</time>
+								<h2>{titreCourt(post)}</h2>
+								{texte && <p class="resume">{texte}</p>}
+								<span class="lien">Voir le reportage</span>
+							</div>
+							<div class="photo">
+								{photo && (
+									<img src={photo.src} width={photo.w} height={photo.h} alt="" loading="lazy" decoding="async" />
+								)}
+							</div>
+						</div>
+					</a>
+				</article>
+			);
+		})
+	}
+</section>
+) : (
 <section class="expositions-grid">
 	{
 		posts.map((post) => {
@@ -46,6 +79,7 @@ const { posts, eyebrow, title, subtitle } = Astro.props;
 		})
 	}
 </section>
+)}
 
 <style>
 	.page-header {
@@ -120,6 +154,115 @@ const { posts, eyebrow, title, subtitle } = Astro.props;
 		.expositions-grid {
 			grid-template-columns: 1fr;
 			gap: 2.25rem;
+		}
+	}
+
+	/* Variante « millésimes » (page Expositions) */
+	.millesimes {
+		position: relative;
+	}
+	.millesimes::before {
+		content: '';
+		position: absolute;
+		top: 0;
+		bottom: 0;
+		left: 50%;
+		width: 1px;
+		background: var(--accent);
+		opacity: 0.55;
+	}
+	.millesime {
+		position: relative;
+		padding-bottom: 4.5rem;
+	}
+	.millesime a {
+		display: block;
+		color: inherit;
+		text-decoration: none;
+	}
+	.annee {
+		position: relative;
+		width: max-content;
+		margin: 0 auto 2rem;
+		padding: 0.3rem 1rem;
+		background: var(--bg);
+		font-family: 'Playfair Display', Georgia, serif;
+		font-size: 2.6rem;
+		line-height: 1;
+		color: var(--accent);
+	}
+	.colonnes {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		align-items: start;
+	}
+	.texte {
+		padding-right: 2.75rem;
+		text-align: right;
+	}
+	.photo {
+		padding-left: 2.75rem;
+	}
+	.photo img {
+		display: block;
+		width: 100%;
+		height: auto;
+		margin: 0;
+		box-shadow: none;
+		border-radius: 2px;
+		transition: opacity 0.3s ease;
+	}
+	.millesime a:hover .photo img {
+		opacity: 0.88;
+	}
+	.millesime h2 {
+		font-family: 'Inter', -apple-system, sans-serif;
+		font-size: 1.05rem;
+		font-weight: 500;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+		line-height: 1.5;
+		color: var(--accent);
+		margin: 0 0 1rem;
+	}
+	.resume {
+		font-family: 'Playfair Display', Georgia, serif;
+		font-size: 1rem;
+		line-height: 1.75;
+		margin: 0 0 1.25rem;
+	}
+	.lien {
+		font-size: 0.78rem;
+		letter-spacing: 0.16em;
+		text-transform: uppercase;
+		color: var(--accent);
+		border-bottom: 1px solid transparent;
+		transition: border-color 0.2s ease;
+	}
+	.millesime a:hover .lien {
+		border-bottom-color: var(--accent);
+	}
+	@media (max-width: 720px) {
+		.millesimes::before {
+			display: none;
+		}
+		.annee {
+			margin-bottom: 1.25rem;
+		}
+		.colonnes {
+			grid-template-columns: 1fr;
+		}
+		.texte {
+			order: 2;
+			padding: 1.25rem 0 0;
+			text-align: center;
+		}
+		.photo {
+			order: 1;
+			padding: 0;
+		}
+		.millesime {
+			padding-bottom: 3rem;
 		}
 	}
 </style>
