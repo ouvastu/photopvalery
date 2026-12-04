@@ -1,0 +1,83 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="fr">
+	<head>
+		<BaseHead
+			title={`Mentions légales et droits — ${SITE_TITLE}`}
+			description="Mentions légales du site photopvalery : auteur et propriété des photographies, droits des œuvres et des personnes représentées, demandes de retrait."
+		/>
+	</head>
+	<body>
+		<Header />
+		<main class="mentions">
+			<p class="eyebrow">Gilles Hutchinson</p>
+			<h1>Mentions légales et droits</h1>
+
+			<h2>Éditeur du site</h2>
+			<p>
+				Ce site est édité par Gilles Hutchinson, photographe. Il est hébergé par Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis.
+			</p>
+
+			<h2>Les photographies</h2>
+			<p>
+				Toutes les photographies publiées sur ce site ont été réalisées par Gilles Hutchinson dans le cadre de commandes du musée Paul Valéry de Sète. Gilles Hutchinson en conserve la propriété et l’ensemble des droits d’auteur.
+			</p>
+			<p>
+				Toutes ces photographies ont été prises lors d’événements publics organisés par le musée&nbsp;: expositions, vernissages, conférences de presse, Journées Paul Valéry, rencontres et lectures.
+			</p>
+			<p>
+				Toute reproduction, représentation ou diffusion, totale ou partielle, sans autorisation écrite préalable est interdite.
+			</p>
+
+			<h2>Les œuvres représentées</h2>
+			<p>
+				Les œuvres visibles sur les photographies restent la propriété de leurs auteurs ou de leurs ayants droit. Les vues de salles et de vernissage ont pour objet de témoigner de la vie du musée et de ses expositions, non de reproduire les œuvres.
+			</p>
+
+			<h2>Les personnes photographiées</h2>
+			<p>
+				Les personnes apparaissant sur les photographies ont été photographiées lors d’événements publics. Les noms indiqués dans les légendes le sont dans le seul but de documenter ces événements.
+			</p>
+
+			<h2>Demande de retrait ou de correction</h2>
+			<p>
+				Un artiste, un ayant droit ou une personne photographiée qui souhaite le retrait d’une photographie, ou la correction d’une légende, peut en faire la demande par le <a href="https://gilleshutchinson.com/contact/" target="_blank" rel="noopener">formulaire de contact</a>. La demande sera traitée dans les meilleurs délais.
+			</p>
+
+			<div class="back-link">
+				<a href="/">← Retour à l’accueil</a>
+			</div>
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	.mentions {
+		max-width: min(720px, calc(100% - 2.5rem));
+	}
+	.eyebrow {
+		font-size: 0.78rem;
+		letter-spacing: 0.2em;
+		text-transform: uppercase;
+		color: var(--accent);
+		margin-bottom: 1rem;
+		font-weight: 500;
+	}
+	h2 {
+		font-size: 1.3rem;
+		margin: 2.5rem 0 0.75rem;
+	}
+	.back-link {
+		margin-top: 3rem;
+		font-size: 0.85rem;
+		letter-spacing: 0.12em;
+		text-transform: uppercase;
+	}
+</style>
