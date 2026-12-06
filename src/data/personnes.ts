@@ -116,6 +116,7 @@ export const PERSONNES: Personne[] = [
 	{ nom: 'Laurent Grison', categorie: 'intervenants', role: 'Poète, Journées Paul Valéry 2020' },
 	{ nom: 'Tsutomu Imai', categorie: 'intervenants', role: 'Universitaire japonais, « Portraits d’un grand artiste » (2019)' },
 	{ nom: 'Michel Jarrety', categorie: 'intervenants', role: 'Biographe de Paul Valéry, conférencier des Journées' },
+	{ nom: 'Frank Lestringant', categorie: 'intervenants', role: 'Universitaire, « Gide et Valéry, de Montpellier à Paris » (2017)' },
 	{ nom: 'Serge Linarès', categorie: 'intervenants', role: 'Universitaire, « Le Temple neuf de l’Album de vers anciens » (2020)' },
 	{ nom: 'William Marx', categorie: 'intervenants', role: 'Professeur au Collège de France, Journées Paul Valéry 2024' },
 	{ nom: 'Daniel Maximin', categorie: 'intervenants', role: 'Poète, Journées Paul Valéry 2020' },

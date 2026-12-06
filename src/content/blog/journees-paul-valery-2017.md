@@ -14,7 +14,7 @@ Le thème de cette édition était :
 
 Mallarmé, Gide, Pierre Louÿs, Gerard Manley Hopkins ou les poètes italiens : trois jours durant, les intervenants ont exploré les amitiés, les lectures et les dialogues de Valéry avec les écrivains de son temps et d’ailleurs. Les Journées s’ouvraient aussi sur l’exposition « Le livre pauvre, autour de Paul Valéry », issue de la donation Daniel Leuwers. Les interventions ont été réunies l’année suivante dans un volume publié par Fata Morgana, _Paul Valéry et les écrivains_.
 
-Le reportage suit la matinée du samedi 23 septembre : la conférence « Valéry et les écrivains » de Michel Jarrety, biographe de Paul Valéry, puis la lecture poétique musicale du poète américain John Taylor, avec le comédien Patrick Vendrin et l’altiste Marion Diaques. Choisissez une séance dans le sommaire ci-dessous pour en voir les photos.
+Le reportage suit la journée du samedi 23 septembre : la conférence « Valéry et les écrivains » de Michel Jarrety, biographe de Paul Valéry, la lecture poétique musicale du poète américain John Taylor, avec le comédien Patrick Vendrin et l’altiste Marion Diaques, puis, l’après-midi dans le jardin du musée, la conférence de Frank Lestringant sur l’amitié de Gide et Valéry, nouée à Montpellier en décembre 1890. Choisissez une séance dans le sommaire ci-dessous pour en voir les photos.
 
 _Photographies : Gilles Hutchinson – Musée Paul Valéry, Sète, septembre 2017._
 
@@ -95,3 +95,91 @@ _John Taylor, poète invité (États-Unis), avec Patrick Vendrin, comédien, et 
 <figure class="photo-figure"><img src="/images/jpv2017-033.webp" alt="Patrick Vendrin et John Taylor partagent une feuille, Marion Diaques tient son alto — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Patrick Vendrin et John Taylor partagent une feuille, Marion Diaques tient son alto — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
 
 <figure class="photo-figure"><img src="/images/jpv2017-034.webp" alt="Après la lecture, John Taylor en conversation avec Michel Jarrety, cravate rouge, et quelques auditeurs — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Après la lecture, John Taylor en conversation avec Michel Jarrety, cravate rouge, et quelques auditeurs — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<h2 class="section-photos" id="lestringant">« Gide et Valéry, de Montpellier à Paris », par Frank Lestringant</h2>
+
+_Conférence de Frank Lestringant dans le jardin du musée — samedi 23 septembre, 15 h_
+
+<figure class="photo-figure"><img src="/images/jpv2017-035.webp" alt="Le public nombreux sous les parasols blancs du jardin du musée, Frank Lestringant au fond à sa table — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Le public nombreux sous les parasols blancs du jardin du musée, Frank Lestringant au fond à sa table — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-036.webp" alt="Les rangs serrés des auditeurs sous les parasols, face à Frank Lestringant — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Les rangs serrés des auditeurs sous les parasols, face à Frank Lestringant — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-037.webp" alt="Frank Lestringant parle au micro à sa table, au-dessus des têtes du public — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Frank Lestringant parle au micro à sa table, au-dessus des têtes du public — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-038.webp" alt="Une auditrice à lunettes et foulard blanc lit le programme des Journées — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Une auditrice à lunettes et foulard blanc lit le programme des Journées — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-039.webp" alt="Dans le public, un homme en chemise jaune vif au premier plan — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Dans le public, un homme en chemise jaune vif au premier plan — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-040.webp" alt="Frank Lestringant à sa table sous le parasol, le public au premier plan — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Frank Lestringant à sa table sous le parasol, le public au premier plan — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-041.webp" alt="Frank Lestringant au micro, encadré par les parasols et les branches — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Frank Lestringant au micro, encadré par les parasols et les branches — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-042.webp" alt="Topolino, au premier plan, tient son dessin à l’encre ; derrière, le public sur l’herbe près de l’estrade — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Topolino, au premier plan, tient son dessin à l’encre ; derrière, le public sur l’herbe près de l’estrade — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-043.webp" alt="Frank Lestringant vu de dos à sa table, face au public assis sous les parasols — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Frank Lestringant vu de dos à sa table, face au public assis sous les parasols — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-044.webp" alt="Frank Lestringant de dos, le bras levé, face aux premiers rangs — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Frank Lestringant de dos, le bras levé, face aux premiers rangs — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-045.webp" alt="Frank Lestringant de dos, les auditeurs des premiers rangs attentifs — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Frank Lestringant de dos, les auditeurs des premiers rangs attentifs — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-046.webp" alt="La conférence vue à travers le feuillage du jardin — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>La conférence vue à travers le feuillage du jardin — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-047.webp" alt="L’estrade verte et la table de Frank Lestringant, le public assis sur les côtés dans l’herbe — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>L’estrade verte et la table de Frank Lestringant, le public assis sur les côtés dans l’herbe — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-048.webp" alt="Frank Lestringant à sa table sur l’estrade, une lanterne posée au bord — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Frank Lestringant à sa table sur l’estrade, une lanterne posée au bord — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-049.webp" alt="Frank Lestringant au micro, cravate bleue, une bouteille d’eau sur la table — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Frank Lestringant au micro, cravate bleue, une bouteille d’eau sur la table — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-050.webp" alt="Frank Lestringant lit ses notes, dans la lumière du jardin — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Frank Lestringant lit ses notes, dans la lumière du jardin — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-051.webp" alt="Un auditeur à lunettes noires à travers les feuilles — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Un auditeur à lunettes noires à travers les feuilles — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-052.webp" alt="Topolino accroupi dans l’herbe, au bord du public — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Topolino accroupi dans l’herbe, au bord du public — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-053.webp" alt="Dans l’ombre, un rayon de soleil éclaire une auditrice en veste jaune qui se protège les yeux — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Dans l’ombre, un rayon de soleil éclaire une auditrice en veste jaune qui se protège les yeux — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-054.webp" alt="Au premier rang, des auditeurs de profil, dont deux jeunes femmes blondes — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Au premier rang, des auditeurs de profil, dont deux jeunes femmes blondes — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-055.webp" alt="Les rangs du public sous les parasols, Frank Lestringant au fond — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Les rangs du public sous les parasols, Frank Lestringant au fond — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-056.webp" alt="Frank Lestringant au micro, le public vu de dos — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Frank Lestringant au micro, le public vu de dos — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-057.webp" alt="Une auditrice brandit son programme au milieu du public — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Une auditrice brandit son programme au milieu du public — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-058.webp" alt="Vue d’ensemble du jardin : les fauteuils tressés, les parasols et le public — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Vue d’ensemble du jardin : les fauteuils tressés, les parasols et le public — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-059.webp" alt="Dans le public, des visages de profil tournés vers l’orateur — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Dans le public, des visages de profil tournés vers l’orateur — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-060.webp" alt="Le jardin du musée, les parasols et le public, Frank Lestringant au fond sous la roche — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Le jardin du musée, les parasols et le public, Frank Lestringant au fond sous la roche — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-061.webp" alt="La conférence vue à travers les branches d’un olivier — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>La conférence vue à travers les branches d’un olivier — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-062.webp" alt="Frank Lestringant au micro, entre les parasols et la végétation — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Frank Lestringant au micro, entre les parasols et la végétation — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-063.webp" alt="Frank Lestringant à sa table, le public au premier plan à travers le feuillage — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Frank Lestringant à sa table, le public au premier plan à travers le feuillage — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-064.webp" alt="Frank Lestringant au loin, le public assis au premier plan — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Frank Lestringant au loin, le public assis au premier plan — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-065.webp" alt="Le public au complet sous les parasols, Frank Lestringant au fond — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Le public au complet sous les parasols, Frank Lestringant au fond — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-066.webp" alt="Les rangs serrés des auditeurs, Frank Lestringant au micro — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Les rangs serrés des auditeurs, Frank Lestringant au micro — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-067.webp" alt="Une autre vue des rangs du public sous les parasols — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Une autre vue des rangs du public sous les parasols — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-068.webp" alt="Dans le public, une auditrice aux cheveux gris de dos et un homme en chapeau — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Dans le public, une auditrice aux cheveux gris de dos et un homme en chapeau — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-069.webp" alt="Le public assis dans l’herbe et sur les fauteuils tressés, au bord du jardin — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Le public assis dans l’herbe et sur les fauteuils tressés, au bord du jardin — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-070.webp" alt="Frank Lestringant de dos à sa table, face au public qui remplit le jardin — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Frank Lestringant de dos à sa table, face au public qui remplit le jardin — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-071.webp" alt="Après la conférence, Frank Lestringant échange avec un jeune homme barbu en veste claire — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Après la conférence, Frank Lestringant échange avec un jeune homme barbu en veste claire — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-072.webp" alt="Conversations dans le jardin, une femme au foulard violet — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Conversations dans le jardin, une femme au foulard violet — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-073.webp" alt="Maïthé Vallès-Bled en conversation avec Frank Lestringant — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Maïthé Vallès-Bled en conversation avec Frank Lestringant — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-074.webp" alt="Frank Lestringant et Maïthé Vallès-Bled entourés d’auditeurs dans le jardin — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Frank Lestringant et Maïthé Vallès-Bled entourés d’auditeurs dans le jardin — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-075.webp" alt="Maïthé Vallès-Bled, Frank Lestringant et quelques auditeurs sous les arbres — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Maïthé Vallès-Bled, Frank Lestringant et quelques auditeurs sous les arbres — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-076.webp" alt="Frank Lestringant, de profil, en conversation avec des auditeurs — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Frank Lestringant, de profil, en conversation avec des auditeurs — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
