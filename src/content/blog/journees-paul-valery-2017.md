@@ -14,7 +14,7 @@ Le thème de cette édition était :
 
 Mallarmé, Gide, Pierre Louÿs, Gerard Manley Hopkins ou les poètes italiens : trois jours durant, les intervenants ont exploré les amitiés, les lectures et les dialogues de Valéry avec les écrivains de son temps et d’ailleurs. Les Journées s’ouvraient aussi sur l’exposition « Le livre pauvre, autour de Paul Valéry », issue de la donation Daniel Leuwers. Les interventions ont été réunies l’année suivante dans un volume publié par Fata Morgana, _Paul Valéry et les écrivains_.
 
-Le reportage suit la journée du samedi 23 septembre : la conférence « Valéry et les écrivains » de Michel Jarrety, biographe de Paul Valéry, la lecture poétique musicale du poète américain John Taylor, avec le comédien Patrick Vendrin et l’altiste Marion Diaques, puis, l’après-midi dans le jardin du musée, la conférence de Frank Lestringant sur l’amitié de Gide et Valéry, nouée à Montpellier en décembre 1890. Choisissez une séance dans le sommaire ci-dessous pour en voir les photos.
+Le reportage suit la journée du samedi 23 septembre : la conférence « Valéry et les écrivains » de Michel Jarrety, biographe de Paul Valéry, la lecture poétique musicale du poète américain John Taylor, avec le comédien Patrick Vendrin et l’altiste Marion Diaques, la conférence de Frank Lestringant sur l’amitié de Gide et Valéry, nouée à Montpellier en décembre 1890, donnée l’après-midi dans le jardin du musée, et enfin la visite commentée de l’exposition « Le livre pauvre » par Daniel Leuwers lui-même. L’exposition réunissait les trente-six collections du Livre pauvre conçues autour de Paul Valéry, soit 515 livres d’artiste hors commerce, tirés pour la plupart à quatre exemplaires, où poètes et plasticiens dialoguent à partir d’un vers ou d’un titre du poète. Choisissez une séance dans le sommaire ci-dessous pour en voir les photos.
 
 _Photographies : Gilles Hutchinson – Musée Paul Valéry, Sète, septembre 2017._
 
@@ -183,3 +183,77 @@ _Conférence de Frank Lestringant dans le jardin du musée — samedi 23 septemb
 <figure class="photo-figure"><img src="/images/jpv2017-075.webp" alt="Maïthé Vallès-Bled, Frank Lestringant et quelques auditeurs sous les arbres — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Maïthé Vallès-Bled, Frank Lestringant et quelques auditeurs sous les arbres — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
 
 <figure class="photo-figure"><img src="/images/jpv2017-076.webp" alt="Frank Lestringant, de profil, en conversation avec des auditeurs — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Frank Lestringant, de profil, en conversation avec des auditeurs — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<h2 class="section-photos" id="livre-pauvre">Visite commentée de l’exposition « Le livre pauvre »</h2>
+
+_Visite de l’exposition « Le livre pauvre, autour de Paul Valéry », par Daniel Leuwers, donateur de la collection — samedi 23 septembre, 16 h 30_
+
+<figure class="photo-figure"><img src="/images/jpv2017-077.webp" alt="Daniel Leuwers, gilet noir et feuilles à la main, accueille les visiteurs au début de la visite — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Daniel Leuwers, gilet noir et feuilles à la main, accueille les visiteurs au début de la visite — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-078.webp" alt="Le groupe se forme dans la salle aux étagères orange, Daniel Leuwers à droite — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Le groupe se forme dans la salle aux étagères orange, Daniel Leuwers à droite — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-079.webp" alt="Visiteurs attentifs dans la salle de l’exposition, une femme en foulard blanc au premier plan — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Visiteurs attentifs dans la salle de l’exposition, une femme en foulard blanc au premier plan — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-080.webp" alt="Le groupe autour des vitrines plates de la salle blanche et orange — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Le groupe autour des vitrines plates de la salle blanche et orange — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-081.webp" alt="Daniel Leuwers au milieu du groupe, entre les vitrines — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Daniel Leuwers au milieu du groupe, entre les vitrines — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-082.webp" alt="Daniel Leuwers commente l’exposition, le groupe rassemblé autour des vitrines — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Daniel Leuwers commente l’exposition, le groupe rassemblé autour des vitrines — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-083.webp" alt="Daniel Leuwers parle au groupe, les étagères de livres pauvres au fond — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Daniel Leuwers parle au groupe, les étagères de livres pauvres au fond — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-084.webp" alt="Daniel Leuwers, le bras tendu, présente la collection aux visiteurs — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Daniel Leuwers, le bras tendu, présente la collection aux visiteurs — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-085.webp" alt="Le groupe se presse dans la salle orange, à l’entrée de l’exposition « Le livre pauvre » — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Le groupe se presse dans la salle orange, à l’entrée de l’exposition « Le livre pauvre » — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-086.webp" alt="Les visiteurs écoutent, debout entre les étagères orange chargées de livres — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Les visiteurs écoutent, debout entre les étagères orange chargées de livres — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-087.webp" alt="Daniel Leuwers au fond de la salle, devant la fenêtre, face au groupe — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Daniel Leuwers au fond de la salle, devant la fenêtre, face au groupe — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-088.webp" alt="La salle orange pleine de visiteurs, Daniel Leuwers au centre — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>La salle orange pleine de visiteurs, Daniel Leuwers au centre — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-089.webp" alt="Le groupe en cercle autour de Daniel Leuwers, une visiteuse en fauteuil roulant au milieu — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Le groupe en cercle autour de Daniel Leuwers, une visiteuse en fauteuil roulant au milieu — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-090.webp" alt="Daniel Leuwers, feuilles en main, commente un livre pauvre devant la fenêtre — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Daniel Leuwers, feuilles en main, commente un livre pauvre devant la fenêtre — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-091.webp" alt="Daniel Leuwers parle au groupe, entouré de visiteurs de dos — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Daniel Leuwers parle au groupe, entouré de visiteurs de dos — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-092.webp" alt="Daniel Leuwers parle avec animation ; à droite, Jean-Luc Parant en chapeau et écharpe — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Daniel Leuwers parle avec animation ; à droite, Jean-Luc Parant en chapeau et écharpe — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-093.webp" alt="Daniel Leuwers et Jean-Luc Parant, en chapeau, au milieu des visiteurs — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Daniel Leuwers et Jean-Luc Parant, en chapeau, au milieu des visiteurs — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-094.webp" alt="La salle blanche de l’exposition : vitrines plates et étagères de livres pauvres — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>La salle blanche de l’exposition : vitrines plates et étagères de livres pauvres — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-095.webp" alt="Visiteurs le long des étagères, une silhouette en pantalon rouge passe au premier plan — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Visiteurs le long des étagères, une silhouette en pantalon rouge passe au premier plan — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-096.webp" alt="Jean-Luc Parant, en chapeau, parmi les visiteurs devant les vitrines — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Jean-Luc Parant, en chapeau, parmi les visiteurs devant les vitrines — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-097.webp" alt="Jean-Luc Parant et d’autres visiteurs entre les vitrines et les murs orange — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Jean-Luc Parant et d’autres visiteurs entre les vitrines et les murs orange — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-098.webp" alt="Jean-Luc Parant, chapeau et écharpe, regarde les vitrines avec le groupe — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Jean-Luc Parant, chapeau et écharpe, regarde les vitrines avec le groupe — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-099.webp" alt="Un visiteur seul devant le mur des livres pauvres, sous le titre de l’exposition — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Un visiteur seul devant le mur des livres pauvres, sous le titre de l’exposition — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-100.webp" alt="Un livre pauvre ouvert en paravent, poème manuscrit et motifs bleus — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Un livre pauvre ouvert en paravent, poème manuscrit et motifs bleus — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-101.webp" alt="Un livre pauvre déplié, grande forme rouge découpée à côté du texte manuscrit — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Un livre pauvre déplié, grande forme rouge découpée à côté du texte manuscrit — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-102.webp" alt="Les visiteurs se dispersent dans les salles orange et blanches — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Les visiteurs se dispersent dans les salles orange et blanches — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-103.webp" alt="Livres pauvres sur une étagère : manuscrit, formes noires et disque orange — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Livres pauvres sur une étagère : manuscrit, formes noires et disque orange — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-104.webp" alt="Les mêmes livres pauvres, vus de biais, sur l’étagère blanche — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Les mêmes livres pauvres, vus de biais, sur l’étagère blanche — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-105.webp" alt="Une vitrine de livres pauvres illustrés de paysages et de collages — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Une vitrine de livres pauvres illustrés de paysages et de collages — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-106.webp" alt="Étagère de livres pauvres : pliages, aquarelle ronde et texte manuscrit — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Étagère de livres pauvres : pliages, aquarelle ronde et texte manuscrit — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-107.webp" alt="Livres pauvres aux écritures noires serrées et à la tache turquoise — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Livres pauvres aux écritures noires serrées et à la tache turquoise — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-108.webp" alt="Un livre pauvre couvert d’une écriture noire serrée et d’idéogrammes — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Un livre pauvre couvert d’une écriture noire serrée et d’idéogrammes — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-109.webp" alt="Les étagères orange : livres pauvres peints, dessinés et calligraphiés — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Les étagères orange : livres pauvres peints, dessinés et calligraphiés — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-110.webp" alt="Livres pauvres posés sur les gradins orange, dessins de personnages jaunes — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Livres pauvres posés sur les gradins orange, dessins de personnages jaunes — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
+
+<figure class="photo-figure"><img src="/images/jpv2017-111.webp" alt="Un livre pauvre titré « La photo est perdue » parmi les autres œuvres — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson" loading="lazy" /><figcaption>Un livre pauvre titré « La photo est perdue » parmi les autres œuvres — Journées Paul Valéry 2017, Sète — © Gilles Hutchinson</figcaption></figure>
