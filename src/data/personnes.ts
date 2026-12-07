@@ -144,6 +144,7 @@ export const PERSONNES: Personne[] = [
 	{ nom: 'Nicolas Grosso', categorie: 'musiciens', role: 'Musicien, Journées Paul Valéry 2022' },
 	{ nom: 'Valérie Eloïse Labro', categorie: 'musiciens', role: 'Spectacle-lecture « Crépuscule de l’amour » (2019)', cle: 'Valérie Eloïse' },
 	{ nom: 'Marion Diaques', categorie: 'musiciens', role: 'Alto et voix, Journées Paul Valéry 2017' },
+	{ nom: 'Maksoud Grèze', categorie: 'musiciens', role: 'Saz et voix, « Paul Valéry, Poésie perdue » (2017)' },
 	{ nom: 'Bertrand Mahieu', photo: 'jpv2024-sam2-014.webp', categorie: 'musiciens', role: 'Violon, Journées Paul Valéry 2024' },
 	{ nom: 'Claire Menguy', categorie: 'musiciens', role: 'Violoncelle, Journées Paul Valéry 2022' },
 	{ nom: 'Roula Safar', categorie: 'musiciens', role: 'Mezzo-soprano, « Le Cimetière marin » chanté (2020)' },
@@ -151,6 +152,7 @@ export const PERSONNES: Personne[] = [
 
 	// Comédiens et conteurs
 	{ nom: 'Michel Arbatz', categorie: 'comediens', role: 'Comédien, lecture de « Degas Danse Dessin » (2019)' },
+	{ nom: 'Olivia Nicosia', categorie: 'comediens', role: 'Comédienne-chanteuse, « Paul Valéry, Poésie perdue » (2017)' },
 	{ nom: 'Marianne Denicourt', categorie: 'comediens', role: 'Comédienne, Journées Paul Valéry 2022' },
 	{ nom: 'Yves Ferry', categorie: 'comediens', role: 'Comédien, « Poésies de Paul Valéry » (2020)' },
 	{ nom: 'Julien Guill', categorie: 'comediens', role: 'Comédien, « Le Cimetière marin » (2020)' },
