@@ -570,7 +570,7 @@ const jsonLd = {
 				const zones = $('lb-zones');
 				let oeuvres = null;
 				const fichierDe = (url) => decodeURIComponent(url.split('?')[0].split('/').pop());
-				const avecOeuvres = sections.some((g) => g.photos.some((img) => /figlibre-|peinpoesie-salles-/.test(source(img))));
+				const avecOeuvres = sections.some((g) => g.photos.some((img) => /figlibre-|peinpoesie-salles-|vilar-salles-/.test(source(img))));
 				const chargement = avecOeuvres
 					? fetch('/oeuvres.json').then((r) => (r.ok ? r.json() : null)).then((d) => (oeuvres = d)).catch(() => null)
 					: Promise.resolve(null);
