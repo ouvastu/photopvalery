@@ -77,7 +77,11 @@
 		"vl-plagerouge": ["Andrée Schlegel Vilar", "« La Plage rouge », tapisserie, 1971"],
 		"vl-assis": ["Valentine Schlegel", "« Jean Vilar assis », 1984"],
 		"vl-buste": ["Valentine Schlegel", "« Jean Vilar », buste en terre cuite, 1984"],
-		"vl-sorciere": ["Mario Prassinos", "« La Sorcière », maquette de costume pour « Macbeth », 1954"]
+		"vl-sorciere": ["Mario Prassinos", "« La Sorcière », maquette de costume pour « Macbeth », 1954"],
+		"va-femmenue": ["Louis Valtat", "« Femme nue », 1897"],
+		"va-porteuses": ["Louis Valtat", "« Les Porteuses d’eau », 1897"],
+		"va-rastel": ["Louis Valtat", "« Le Rastel d’Agay », vers 1898"],
+		"va-fauteuilbleu": ["Louis Valtat", "« Femme nue au fauteuil bleu »"]
 	},
 	"photos": {
 		"figlibre-salles-001.webp": [["blais", 7, 31, 15, 30], ["tizio", 37, 29, 15, 29], ["museehomme", 67, 19, 25, 44]],
@@ -261,6 +265,19 @@
 		"vilar-salles-095.webp": [["vl-sorciere", 27, 60, 17, 30]],
 		"vilar-salles-105.webp": [["vl-assis", 9, 34, 23, 57], ["vl-buste", 41, 44, 9, 12]],
 		"vilar-salles-106.webp": [["vl-assis", 18, 26, 23, 68], ["vl-buste", 63, 38, 9, 15]],
-		"vilar-salles-107.webp": [["vl-assis", 20, 34, 27, 60], ["vl-buste", 75, 44, 10, 15]]
+		"vilar-salles-107.webp": [["vl-assis", 20, 34, 27, 60], ["vl-buste", 75, 44, 10, 15]],
+		"valtat-salles-007.webp": [["va-femmenue", 58, 18, 31, 60]],
+		"valtat-salles-008.webp": [["va-femmenue", 5, 31, 13, 36], ["va-porteuses", 52, 36, 18, 23]],
+		"valtat-salles-009.webp": [["va-femmenue", 3, 21, 12, 51], ["va-porteuses", 45, 35, 20, 25]],
+		"valtat-salles-010.webp": [["va-porteuses", 2, 28, 27, 33]],
+		"valtat-salles-013.webp": [["va-femmenue", 31, 43, 13, 24]],
+		"valtat-salles-014.webp": [["va-femmenue", 20, 47, 9, 15]],
+		"valtat-salles-015.webp": [["va-femmenue", 42, 45, 13, 25]],
+		"valtat-salles-018.webp": [["va-rastel", 4, 46, 8, 10]],
+		"valtat-salles-019.webp": [["va-rastel", 3, 46, 8, 10]],
+		"valtat-salles-029.webp": [["va-rastel", 3, 43, 8, 10]],
+		"valtat-salles-036.webp": [["va-fauteuilbleu", 34, 39, 12, 22]],
+		"valtat-salles-037.webp": [["va-fauteuilbleu", 76, 40, 10, 19]],
+		"valtat-salles-038.webp": [["va-fauteuilbleu", 67, 36, 13, 23]]
 	}
 }
