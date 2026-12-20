@@ -200,6 +200,47 @@ const jsonLd = {
 				box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
 				z-index: 2;
 			}
+			/* Point blanc qui pulse au centre de l'œuvre : signale qu'elle est identifiée */
+			:global(.lb-point) {
+				position: absolute;
+				left: 50%;
+				top: 50%;
+				width: 10px;
+				height: 10px;
+				margin: -5px 0 0 -5px;
+				border-radius: 50%;
+				background: #fff;
+				box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18), 0 1px 3px rgba(0, 0, 0, 0.35);
+				pointer-events: none;
+				transition: opacity 0.15s ease;
+			}
+			:global(.lb-point::after) {
+				content: '';
+				position: absolute;
+				inset: 0;
+				border-radius: 50%;
+				background: #fff;
+				animation: lb-pulse 2.4s ease-out infinite;
+			}
+			:global(.lb-zone:hover .lb-point) {
+				opacity: 0;
+			}
+			@keyframes lb-pulse {
+				0% {
+					transform: scale(1);
+					opacity: 0.7;
+				}
+				70%,
+				100% {
+					transform: scale(2.8);
+					opacity: 0;
+				}
+			}
+			@media (prefers-reduced-motion: reduce) {
+				:global(.lb-point::after) {
+					display: none;
+				}
+			}
 			:global(.lb-bulle) {
 				position: absolute;
 				left: 50%;
@@ -603,7 +644,9 @@ const jsonLd = {
 								e.textContent = titre;
 								b.append(e);
 							}
-							z.append(b);
+							const p = document.createElement('span');
+							p.className = 'lb-point';
+							z.append(p, b);
 							return z;
 						}));
 						caler();

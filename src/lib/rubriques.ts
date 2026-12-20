@@ -1,11 +1,5 @@
 import type { CollectionEntry } from 'astro:content';
 import photos from '../data/photos.json';
-import oeuvresJson from '../../public/oeuvres.json';
-
-const oeuvres = oeuvresJson as unknown as {
-	oeuvres: Record<string, [string, string]>;
-	photos: Record<string, [string, number, number, number, number][]>;
-};
 
 export const JOURNEES = 'journees-paul-valery';
 
@@ -23,18 +17,6 @@ const versVignette = (nom: string) =>
 function nomDeCouverture(post: CollectionEntry<'blog'>) {
 	const candidats = [post.data.coverImage, post.body?.match(/src="\/images\/([^"]+)"/)?.[1]];
 	return candidats.find((n): n is string => !!n && n in dimensions);
-}
-
-/**
- * Œuvre identifiée sur la photo de couverture (public/oeuvres.json, mêmes zones que la visionneuse) :
- * centre de la première zone, en % de la photo, et nom de l'artiste. null si rien n'est identifié.
- */
-export function oeuvreDeCouverture(post: CollectionEntry<'blog'>) {
-	const nom = nomDeCouverture(post);
-	const zone = nom && oeuvres.photos[nom.replace(/\.[^.]+$/, '.webp')]?.[0];
-	if (!zone) return null;
-	const [id, x, y, l, h] = zone;
-	return { x: x + l / 2, y: y + h / 2, artiste: oeuvres.oeuvres[id]?.[0] ?? '' };
 }
 
 /** Vignette de couverture (listes, frise de l'accueil). */
